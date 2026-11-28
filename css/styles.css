@@ -54,12 +54,17 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 20px}
 .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
 .project{display:flex;flex-direction:column;gap:10px;padding:0;overflow:hidden}
 .project .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--bg2),var(--border));display:grid;place-items:center;color:var(--muted);font-size:.9rem;width:100%;object-fit:cover}
+.project .thumb-gallery{aspect-ratio:16/9;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:var(--bg2)}
+.project .thumb-gallery img{width:100%;height:100%;min-height:0;object-fit:contain;background:var(--card);border-radius:8px}
 .project .body{padding:0 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .project h3{margin:14px 0 0}
+.gallery-note{margin:0;color:var(--muted);font-size:.85rem}
 .tag{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700}
 .project dl{margin:0}
 .project dt{font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:8px}
 .project dd{margin:2px 0 0}
+.contributions{margin:4px 0 0;padding-left:20px}
+.contributions li+li{margin-top:5px}
 .links{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:8px}
 .todo{background:color-mix(in srgb,var(--warn) 18%,transparent);border-bottom:1px dashed var(--warn);color:var(--warn);padding:0 3px;border-radius:3px}
 .site-footer{padding:28px 0;border-top:1px solid var(--border);color:var(--muted);text-align:center}

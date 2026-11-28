@@ -39,12 +39,24 @@
 
   var projects = D.projects.slice().sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
   $("project-grid").innerHTML = projects.map(function (pr) {
-    var thumb = pr.image
+    var thumb = pr.gallery && pr.gallery.length
+      ? '<div class="thumb-gallery" role="group" aria-label="Character artwork samples">' +
+        pr.gallery.map(function (img) {
+          return '<img src="' + esc(img.src) + '" alt="' + esc(img.alt) + '" loading="lazy">';
+        }).join("") + "</div>"
+      : pr.image
       ? '<img class="thumb" src="' + esc(pr.image) + '" alt="' + esc(pr.title) + ' screenshot" loading="lazy">'
       : '<div class="thumb" aria-hidden="true">Screenshot / video placeholder</div>';
-    return '<article class="card project">' + thumb + '<div class="body"><span class="tag">' + t(pr.type) + "</span><h3>" + t(pr.title) + "</h3><p>" + t(pr.summary) + "</p><dl>" +
+    var team = pr.team ? "<dt>Team</dt><dd>" + t(pr.team) + "</dd>" : "";
+    var contributions = pr.contributions && pr.contributions.length
+      ? "<dt>Selected contributions</dt><dd><ul class=\"contributions\">" +
+        pr.contributions.map(function (item) { return "<li>" + t(item) + "</li>"; }).join("") + "</ul></dd>"
+      : "";
+    var galleryNote = pr.galleryNote ? '<p class="gallery-note">' + t(pr.galleryNote) + "</p>" : "";
+    return '<article class="card project">' + thumb + '<div class="body"><span class="tag">' + t(pr.type) + "</span><h3>" + t(pr.title) + "</h3><p>" + t(pr.summary) + "</p>" + galleryNote + "<dl>" +
       "<dt>Problem</dt><dd>" + t(pr.problem) + "</dd>" +
       "<dt>My role</dt><dd>" + t(pr.role) + "</dd>" +
+      team + contributions +
       "<dt>Outcome</dt><dd>" + t(pr.outcome) + "</dd></dl>" +
       '<ul class="chips" aria-label="Technologies">' + pr.tech.map(function (x) { return '<li class="chip">' + t(x) + "</li>"; }).join("") + "</ul>" +
       '<div class="links">' + (pr.links || []).map(function (l) { return link(l.label, l.url); }).join("") + "</div></div></article>";
@@ -52,7 +64,7 @@
 
   function eduCard(e, icon) {
     return '<div class="card"><h3><span aria-hidden="true">' + icon + "</span> " + t(e.title) + '</h3><p class="meta">' + t(e.org) + " · " + t(e.date) + "</p><p>" + t(e.detail) + "</p>" +
-      (e.link ? '<p>' + link("Verify credential", e.link) + "</p>" : "") + "</div>";
+      (e.link ? '<p>' + link(e.linkLabel || "Verify credential", e.link) + "</p>" : "") + "</div>";
   }
   $("edu-grid").innerHTML =
     D.education.map(function (e) { return eduCard(e, "🎓"); }).join("") +
