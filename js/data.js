@@ -141,16 +141,16 @@ window.PORTFOLIO = {
       contributions: [
         "Created a modular quest and dialogue system designed to let designers add narrative content without code changes.",
         "Implemented enemy AI and audio systems; designed and developed final-boss mechanics, AI behavior, and combat flow.",
-        "Created a Shader Graph outline effect for selected characters and authored character assets.",
+        "Modeled character assets in Blender and created a Shader Graph outline effect for selected characters.",
         "Project documentation also describes a JSON save system for quests, player stats and level, sound settings, environmental state, and inventory, plus scene transitions and player interactions."
       ],
-      tech: ["Unity", "C#", "Shader Graph", "Git"],
+      tech: ["Unity", "C#", "Blender", "Shader Graph", "Git"],
       outcome: "Reached a playable prototype; the capstone remains unfinished.",
       gallery: [
         { src: "assets/iron-echoes-character-sample-1.png", alt: "3D character model sample 1" },
         { src: "assets/iron-echoes-character-sample-2.png", alt: "3D character model sample 2" }
       ],
-      galleryNote: "[TODO: confirm these supplied character models are Iron Echoes assets.]",
+      galleryNote: "Character model samples created in Blender for Iron Echoes.",
       links: [
         { label: "itch.io project page", url: "https://strayife.itch.io/iron-echos" },
         { label: "GitHub source (private)", url: "https://github.com/WickedSomeone/Iron-Echoes-Capstone" },
