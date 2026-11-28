@@ -5,28 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lance William Harrington - Resume</title>
   <style>
-    @page { size: Letter; margin: 0.55in 0.62in; }
+    @page { size: Letter; margin: 0.42in 0.5in; }
     * { box-sizing: border-box; }
-    body { margin: 0; color: #17212b; font: 10pt/1.35 Arial, Helvetica, sans-serif; }
-    h1 { margin: 0; font-size: 22pt; line-height: 1.1; color: #28134b; }
-    h2 { margin: 12pt 0 4pt; padding-bottom: 3pt; border-bottom: 1.5pt solid #18864b; color: #28134b; font-size: 11pt; text-transform: uppercase; letter-spacing: .06em; }
+    body { margin: 0; color: #17212b; font: 9.4pt/1.22 Arial, Helvetica, sans-serif; }
+    h1 { margin: 0; font-size: 21pt; line-height: 1.08; color: #28134b; }
+    h2 { margin: 8pt 0 3pt; padding-bottom: 2pt; border-bottom: 1.5pt solid #18864b; color: #28134b; font-size: 10.2pt; text-transform: uppercase; letter-spacing: .06em; }
     p { margin: 3pt 0; }
-    .contact { margin: 4pt 0 8pt; font-size: 9pt; }
+    .contact { margin: 3pt 0 5pt; font-size: 8.5pt; }
     a { color: #28134b; text-decoration: none; }
-    .summary { font-size: 10pt; }
+    .summary { font-size: 9.4pt; }
     .skills { margin: 2pt 0; }
-    .project { margin: 6pt 0; }
-    .project h3 { margin: 0; font-size: 10pt; }
+    .project { margin: 4pt 0; }
+    .project h3 { margin: 0; font-size: 9.4pt; }
     .project .meta { color: #485463; font-size: 9pt; }
-    ul { margin: 3pt 0 0 15pt; padding: 0; }
-    li { margin: 2pt 0; padding-left: 1pt; }
+    ul { margin: 2pt 0 0 14pt; padding: 0; }
+    li { margin: 1pt 0; padding-left: 1pt; }
     .education-row { display: flex; justify-content: space-between; gap: 12pt; }
-    .note { color: #394657; font-size: 8.5pt; }
+    .note { color: #394657; font-size: 8pt; }
     @media screen {
-      body { max-width: 8.5in; min-height: 11in; margin: 24px auto; padding: .55in .62in; box-shadow: 0 2px 24px #0002; }
-      .draft { border: 1px solid #d5c887; background: #fff9db; padding: 5px 8px; margin: 6px 0; font-size: 9pt; }
+      body { max-width: 8.5in; min-height: 11in; margin: 24px auto; padding: .42in .5in; box-shadow: 0 2px 24px #0002; }
     }
-    @media print { .draft { display: none; } }
   </style>
 </head>
 <body>
@@ -45,14 +43,14 @@
   <main>
     <section>
       <h2>Summary</h2>
-      <p class="summary">Early-career software and game developer with a B.S. in Simulation and Game Design and project experience in Unity 6/C# gameplay systems, Java and Android. Interested in entry-level game and software development roles.</p>
+      <p class="summary">Gameplay programmer with a B.S. in Simulation and Game Design and a Unity Certified Associate: Programmer credential. Unity/C# project experience includes enemy AI, pathfinding, quest/dialogue, character control, combat, and save systems. Seeking an entry-level gameplay or gameplay-systems role.</p>
     </section>
 
     <section>
       <h2>Technical Skills</h2>
       <p class="skills"><strong>Languages:</strong> C#, Java</p>
-      <p class="skills"><strong>Game development:</strong> Unity 6, gameplay programming, state machines, ScriptableObjects</p>
-      <p class="skills"><strong>Platforms and tools:</strong> Android Studio, Git, GitHub, Universal Render Pipeline, Input System, Cinemachine</p>
+      <p class="skills"><strong>Gameplay:</strong> Unity 6, state machines, enemy AI, A* pathfinding, field-of-view sensing, ScriptableObjects, gameplay systems</p>
+      <p class="skills"><strong>Platforms and tools:</strong> Android Studio, Git, GitHub, URP, Input System, Cinemachine, Shader Graph, VFX Graph, Blender rigging</p>
     </section>
 
     <section>
@@ -60,26 +58,40 @@
       <article class="project">
         <h3>Modular Boss Fight System <span class="meta">| Unity 6, C#</span></h3>
         <ul>
-          <li>Developed a reusable character framework organized around a CharacterRig and interface-based operators for movement, animation, camera, input, weapon, and state behaviors.</li>
-          <li>Built a state-factory architecture with player states for free-look, strafe, jumping, falling, and attacks; the project includes a playable character in a BossFight test scene.</li>
-          <li>Project remains in early development; boss AI and enemy states are not implemented.</li>
+          <li>Built a Unity 6/C# CharacterRig with interface-based operators and a state factory for player free-look, strafe, jump, fall, and attacks; boss AI and enemy states remain unimplemented.</li>
         </ul>
-        <p class="meta"><a href="https://github.com/WickedSomeone/Modular_Boss_Fight_System">GitHub repository (private): github.com/WickedSomeone/Modular_Boss_Fight_System</a></p>
+        <p class="meta">Source repository is private.</p>
       </article>
 
       <article class="project">
-        <h3>Iron Echoes: Zenus Uprising <span class="meta">| Unity, C#, Shader Graph</span></h3>
+        <h3>Echoes of Chaos <span class="meta">| Unity, C#, A*, state machines</span></h3>
         <ul>
-          <li>Contributed to a team capstone action RPG that reached a playable prototype; development remains unfinished.</li>
-          <li>The previous portfolio lists work on quest/dialogue, enemy AI/audio, boss mechanics, a Shader Graph outline shader, and character art. Confirm exact individual ownership before sending this resume.</li>
+          <li>Implemented zombie state-machine AI with field-of-view sensing and A* tank pursuit; built a configurable controller, pickups, bomb throwing, and light-based combat for a released three-environment horror game.</li>
         </ul>
-        <p class="meta"><a href="https://github.com/WickedSomeone/Iron-Echoes-Capstone">GitHub repository (private): github.com/WickedSomeone/Iron-Echoes-Capstone</a> | <a href="https://wickedsomeone.itch.io/">itch.io profile</a></p>
+        <p class="meta"><a href="https://strayife.itch.io/echos-of-chaos">Project page</a> | Source repository is private.</p>
       </article>
 
       <article class="project">
-        <h3>Additional Unity Projects <span class="meta">| Unity, C#</span></h3>
-        <p>Ethereal Armageddon (Game 370 team project); Echoes of Chaos (Game 445 project); The Last Bastion; Photogrammetry Game; Unity 2D Pickup and Drop-Off; Unity 2D Sight Raycast.</p>
-        <p class="meta">Project summaries and individual contributions need confirmation before adding detailed bullets.</p>
+        <h3>Ethereal Armageddon <span class="meta">| Unity, C#, Cinemachine, ScriptableObjects</span></h3>
+        <ul>
+          <li>Designed ScriptableObject quest/dialogue systems and a Cinemachine third-person controller; implemented lock-on and enemy state-machine AI, and developed terrain, water, and mountain geometry for an RPG vertical slice.</li>
+        </ul>
+        <p class="meta"><a href="https://wickedsomeone.itch.io/etherial-armageddon">Project page (in development)</a> | Source repository is private.</p>
+      </article>
+
+      <article class="project">
+        <h3>Iron Echoes: Zenith's Uprising <span class="meta">| Unity, C#, Shader Graph, Git</span></h3>
+        <ul>
+          <li>Developed quest/dialogue systems, enemy AI/audio, and final-boss mechanics for a five-person action-RPG capstone that reached a playable but unfinished prototype.</li>
+          <li>Implemented JSON save support for quests, player progression, settings, world state, and inventory; created a selected-character outline shader and character assets.</li>
+        </ul>
+        <p class="meta"><a href="https://strayife.itch.io/iron-echos">Project page</a> | <a href="https://youtu.be/hOvUJcbdLDA">Project overview</a> | <a href="https://youtu.be/0AzWA-kEvyI">Quest-system test</a> | <a href="https://youtu.be/u0To27jlDU0">Boss battle test</a> | Source repository is private.</p>
+      </article>
+
+      <article class="project">
+        <h3>Additional Projects <span class="meta">| Unity</span></h3>
+        <p><strong>The Last Bastion:</strong> designed the map, created the 3D art, and built custom VFX/shaders for a 10-day GameDev.tv Game Jam tower-defense game.</p>
+        <p><strong>Photogrammetry Game:</strong> led programming for a cellphone-scanned environment, implementing player movement, interactions, and puzzle mechanics.</p>
       </article>
     </section>
 
@@ -89,10 +101,9 @@
         <p><strong>B.S., Simulation and Game Design</strong><br>University of Baltimore<br>Specialization: programming and development; minor: mobile app development</p>
         <p>Graduated June 2025</p>
       </div>
-      <p><strong>Unity Certified Associate: Programmer</strong> | Unity Technologies <span class="note">[Certification year / verification link to confirm]</span></p>
+      <p><strong>Unity Certified Associate: Programmer</strong> | Unity Technologies | June 11, 2025 | <a href="https://cp.certmetrics.com/Unity/en/public/verify/credential">Credential verification portal</a></p>
     </section>
 
-    <p class="draft"><strong>Draft note:</strong> confirm Iron Echoes ownership, target-role emphasis, project dates and certification date before applying. The linked GitHub repositories are private and cannot be viewed by recruiters; replace them with public samples. Add verified project-specific demo links when available.</p>
   </main>
 </body>
 </html>
