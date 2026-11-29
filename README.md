@@ -1,16 +1,20 @@
-# Portfolio
+# Lance Harrington Portfolio
 
-Static site (no build) for GitHub Pages: https://wickedsomeone.github.io/
+Static portfolio site for GitHub Pages: https://wickedsomeone.github.io/
 
-## Edit content
-All content lives in `js/data.js`:
-- **Add a skill:** add a string to a group's `items`, or add a new group object.
-- **Add a project:** copy a block in `projects` and fill in problem / role / team / contributions / tech / outcome / links. Put a cover image in `assets/` and set `image`, or add multiple `{ src, alt }` entries to `gallery`.
-- **Placeholders:** any text containing `[TODO ...]` is highlighted on the page. Replace these with confirmed details before sharing the portfolio.
-- Links set to `""` are hidden; `"#TODO"` links should be replaced.
+## Files
 
-## Resume
-`assets/Lance-Harrington-Resume.pdf` is linked from the site. Its printable source is `assets/Lance-Harrington-Resume.html`. The supplied project repositories are private; the portfolio labels them as such, while the itch.io pages and Iron Echoes videos provide public project references.
+- `index.html` contains the portfolio content and project case studies.
+- `styles.css` contains the responsive editorial layout and visual styles.
+- `script.js` adds project filters, accessible case-study dialogs, and click-to-load video. Native project disclosures remain available without JavaScript.
+- `assets/projects/` contains optimized screenshots captured from the project folders.
+- `assets/Lance-Harrington-Resume.pdf` and `assets/favicon.svg` are existing site assets.
+
+The site has no build step or external runtime dependencies. Manrope and DM Mono load from Google Fonts; the page and project content remain static HTML.
 
 ## Preview locally
-`python -m http.server 8000` then open http://localhost:8000.
+
+Run `python -m http.server 8000` from this directory, then open http://localhost:8000/.
+
+GitHub Pages serves the site from the repository root on the `main` branch.
+

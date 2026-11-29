@@ -1,23 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lance William Harrington | Unity Gameplay Programmer</title>
-  <meta name="description" content="Lance William Harrington is an Essex, Maryland gameplay programmer with a B.S. in Simulation and Game Design, Unity/C# project experience, and a Unity Associate Programmer certification.">
+  <meta name="theme-color" content="#F7F3EB">
+  <meta name="description" content="Lance Harrington is a gameplay programmer building responsive gameplay systems, enemy AI, and player interactions in Unity and C#.">
+  <title>Lance Harrington — Gameplay Programmer</title>
   <meta name="author" content="Lance William Harrington">
-  <meta name="theme-color" content="#120d1f">
   <link rel="canonical" href="https://wickedsomeone.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Lance William Harrington | Unity Gameplay Programmer">
-  <meta property="og:description" content="Unity gameplay systems, enemy AI, pathfinding, quest systems, and C# project work. Seeking an entry-level gameplay role.">
+  <meta property="og:title" content="Lance Harrington — Gameplay Programmer">
+  <meta property="og:description" content="Unity gameplay systems, enemy AI, quest systems, and C# project work by Lance Harrington.">
   <meta property="og:url" content="https://wickedsomeone.github.io/">
-  <meta property="og:site_name" content="Lance William Harrington Portfolio">
-  <!-- TODO: add assets/og-image.png (1200x630) and an og:image tag -->
-  <meta name="twitter:card" content="summary">
-
+  <meta property="og:site_name" content="Lance Harrington Portfolio">
+  <meta property="og:image" content="https://wickedsomeone.github.io/assets/projects/iron-echoes-fight.jpg">
+  <meta property="og:image:alt" content="Gameplay capture from Iron Echoes">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,103 +25,246 @@
     "jobTitle": "Gameplay Programmer",
     "url": "https://wickedsomeone.github.io/",
     "email": "Lancewharrington@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Essex",
-      "addressRegion": "MD",
-      "addressCountry": "US"
-    },
     "sameAs": [
       "https://github.com/WickedSomeone",
       "https://www.linkedin.com/in/lancewharrington/",
       "https://wickedsomeone.itch.io/"
     ],
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Baltimore" },
-    "knowsAbout": ["Unity", "C#", "Gameplay programming", "State machines", "Enemy AI", "A* pathfinding", "Quest systems", "Java", "Android development"]
+    "knowsAbout": ["Unity", "C#", "Gameplay programming", "State machines", "Enemy AI", "A* pathfinding", "Quest systems"]
   }
   </script>
-
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" id="brand">Portfolio</a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">☰</button>
-      <nav id="nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+    <a class="wordmark" href="#top" aria-label="Lance Harrington, home"><span class="wordmark-mark">LH</span><span>Lance Harrington</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="container">
-        <p class="eyebrow" id="hero-availability"></p>
-        <h1 id="hero-name"></h1>
-        <p class="hero-role" id="hero-headline"></p>
-        <p class="lead" id="hero-tagline"></p>
-        <div class="cta-row" id="hero-cta"></div>
-        <ul class="badges" aria-label="Highlights">
-          <li>🎓 B.S. Simulation &amp; Game Design</li>
-          <li>🏅 Unity Certified Associate: Programmer</li>
-          <li>⚙️ Unity · C# · Java · Android</li>
-        </ul>
+    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Open to gameplay programming roles</p>
+        <h1 id="hero-title">Gameplay systems.<br><span>Player-first feel.</span></h1>
+        <p class="hero-summary">I’m Lance, a gameplay programmer working in Unity and C#. I build enemy behaviors, player controllers, and the systems that make a game world feel responsive.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://wickedsomeone.github.io/assets/Lance-Harrington-Resume.pdf">View résumé <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Unity 6</span><span>C#</span><span>Gameplay AI</span><span>Systems design</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract diagram of a player state connecting input, AI perception, and the game world">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-crosshair" aria-hidden="true">+</div>
+        <div class="art-card art-card-main"><span class="art-label">PLAYER STATE</span><strong>Engage</strong><div class="state-line"><i></i><i></i><i></i><i></i></div><span class="art-mono">state_machine.update()</span></div>
+        <div class="art-card art-card-small"><span class="pulse"></span><span>AI perception</span><b>ACTIVE</b></div>
+        <div class="art-node node-a">INPUT</div><div class="art-node node-b">WORLD</div>
+        <svg class="art-connectors" viewBox="0 0 500 440" aria-hidden="true"><path d="M88 115 C145 115 152 165 215 165"/><path d="M286 228 C350 228 351 300 421 300"/><path d="M176 320 C230 320 230 270 280 270"/></svg>
+        <span class="art-index">FIG. 01 / GAMEPLAY LOOP</span>
+      </div>
+      <div class="hero-foot"><span>Gameplay programming · Unity / C#</span><span class="scroll-note">Scroll to explore <span aria-hidden="true">↓</span></span></div>
+    </section>
+
+    <section class="intro-band" aria-label="Professional highlights">
+      <div class="section-wrap intro-grid">
+        <div><span class="intro-number">01</span><p>Gameplay<br>programming</p></div>
+        <div><span class="intro-number">02</span><p>AI &amp; state<br>machines</p></div>
+        <div><span class="intro-number">03</span><p>Player systems<br>&amp; interaction</p></div>
+        <div class="intro-credential"><span class="credential-icon" aria-hidden="true">✳</span><p>Unity Certified Associate<br><strong>Programmer</strong></p></div>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About</h2>
-        <div id="about-body"></div>
+    <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Selected projects <span class="heading-rule"></span></p><h2 id="work-title">Built to be played.</h2></div>
+        <p class="section-intro">A selection of team projects and experiments. Each one taught me something new about building systems that feel good in motion.</p>
+      </div>
+
+      <div class="project-tools">
+        <div class="filter-controls" role="radiogroup" aria-label="Filter projects" hidden>
+          <button class="filter-button is-active" type="button" role="radio" data-filter="all" aria-checked="true" tabindex="0">All</button>
+          <button class="filter-button" type="button" role="radio" data-filter="gameplay" aria-checked="false" tabindex="-1">Gameplay &amp; Combat</button>
+          <button class="filter-button" type="button" role="radio" data-filter="ai" aria-checked="false" tabindex="-1">AI &amp; Behavior</button>
+          <button class="filter-button" type="button" role="radio" data-filter="systems" aria-checked="false" tabindex="-1">Systems &amp; Architecture</button>
+          <button class="filter-button" type="button" role="radio" data-filter="tools" aria-checked="false" tabindex="-1">Tools</button>
+        </div>
+        <p class="project-count" data-project-count aria-live="polite" aria-atomic="true">8 projects</p>
+      </div>
+
+      <div class="project-grid" data-project-grid>
+        <article class="project-card project-featured" data-project-card data-categories="gameplay ai systems">
+          <div class="project-visual visual-iron has-cover">
+            <span class="visual-kicker">ACTION RPG / CAPSTONE</span>
+            <img class="project-cover" src="assets/projects/iron-echoes-fight.jpg" alt="Iron Echoes combat test scene with the player facing an enemy" loading="lazy" decoding="async">
+            <span class="visual-caption">01 — GAMEPLAY SYSTEMS</span>
+          </div>
+          <div class="project-body">
+            <div class="project-topline"><span>Capstone · Programmer / character artist · 5-person team</span><span class="project-index">01 / 08</span></div>
+            <h3>Iron Echoes: Zenith’s Uprising</h3>
+            <p>A post-apocalyptic action RPG created with a five-person team. I contributed gameplay, narrative, and save systems, enemy behaviors, and character art.</p>
+            <ul class="contribution-list"><li>Quest, dialogue, save, and scene-transition systems</li><li>Enemy and boss encounter gameplay</li><li>Five interactable NPC models and a Shader Graph outline effect</li></ul>
+            <div class="current-focus"><span class="current-pill">In progress</span><p><strong>Current focus:</strong> refactoring the boss system and developing a modular CharacterRig.</p></div>
+            <div class="tag-row"><span>Unity</span><span>C#</span><span>Blender</span><span>Shader Graph</span></div>
+            <div class="project-links">
+              <a class="project-link" href="https://strayife.itch.io/iron-echos" target="_blank" rel="noreferrer">Project page <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://youtu.be/hOvUJcbdLDA" target="_blank" rel="noreferrer">Project overview <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://strayife.itch.io/iron-echos/devlog" target="_blank" rel="noreferrer">Past devlogs <span aria-hidden="true">↗</span></a>
+            </div>
+            <button class="project-open" type="button" data-open-details hidden>Read the Iron Echoes case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study">
+              <summary>Read the Iron Echoes case study</summary>
+              <div class="case-content">
+                <p class="case-lede">I worked across gameplay and narrative systems on this team capstone, with public first-semester posts documenting the work as it developed.</p>
+                <div class="case-facts"><p><span>Role</span>Gameplay programmer and character artist</p><p><span>Team</span>Five-person capstone team</p><p><span>Technology</span>Unity, C#, Newtonsoft JSON, Blender, Shader Graph</p></div>
+                <section class="case-block"><h4>Contributions</h4><ul><li>Developed an audio system for the game.</li><li>Built quest and dialogue systems and connected them to game progression.</li><li>Implemented a save system for capturing and restoring scene entities through JSON.</li><li>Worked on enemy encounters, portals, and boss gameplay.</li><li>Modeled five interactable NPCs and created an outline effect in Shader Graph.</li></ul></section>
+                <section class="case-block"><h4>Gameplay captures</h4><div class="case-gallery">
+                  <figure><img src="assets/projects/iron-echoes-fight.jpg" alt="Combat test scene in Iron Echoes" loading="lazy" decoding="async"><figcaption>Combat test scene</figcaption></figure>
+                  <figure><img src="assets/projects/iron-echoes-combat.jpg" alt="Iron Echoes player character in a combat encounter" loading="lazy" decoding="async"><figcaption>Encounter playtest</figcaption></figure>
+                  <figure><img src="assets/projects/iron-echoes-world.jpg" alt="In-game Iron Echoes environment with gameplay HUD" loading="lazy" decoding="async"><figcaption>In-game environment and HUD</figcaption></figure>
+                </div></section>
+                <section class="case-block"><h4>Current work in progress</h4><p>The current focus is a refactor of the boss system alongside development of a modular CharacterRig. The diagram shows the intended operator layout at a high level; it does not expose private source code. Earlier prototype work and the current refactor are separate stages of the project.</p>
+                  <figure class="architecture-figure">
+                    <svg class="architecture-diagram" viewBox="0 0 760 390" role="img" aria-labelledby="rig-title rig-description">
+                      <title id="rig-title">CharacterRig and its gameplay operators</title>
+                      <desc id="rig-description">Input, movement, animation, camera, weapon, and state operators connect through a central CharacterRig. The state factory supplies player states to the rig.</desc>
+                      <defs><marker id="rig-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#A96917"/></marker></defs>
+                      <rect class="diagram-panel" x="18" y="18" width="724" height="354" rx="14"/>
+                      <text class="diagram-kicker" x="42" y="52">MODULAR GAMEPLAY ARCHITECTURE</text>
+                      <rect class="diagram-hub" x="286" y="139" width="188" height="92" rx="12"/>
+                      <text class="diagram-main" x="380" y="178" text-anchor="middle">CharacterRig</text>
+                      <text class="diagram-small" x="380" y="202" text-anchor="middle">composition root</text>
+                      <rect class="diagram-node" x="62" y="92" width="148" height="52" rx="9"/><text class="diagram-label" x="136" y="123" text-anchor="middle">Input operator</text>
+                      <rect class="diagram-node" x="62" y="258" width="148" height="52" rx="9"/><text class="diagram-label" x="136" y="289" text-anchor="middle">Movement operator</text>
+                      <rect class="diagram-node" x="550" y="92" width="148" height="52" rx="9"/><text class="diagram-label" x="624" y="123" text-anchor="middle">Animation operator</text>
+                      <rect class="diagram-node" x="550" y="258" width="148" height="52" rx="9"/><text class="diagram-label" x="624" y="289" text-anchor="middle">Camera operator</text>
+                      <rect class="diagram-node diagram-node-soft" x="286" y="276" width="188" height="52" rx="9"/><text class="diagram-label" x="380" y="307" text-anchor="middle">Weapon + state operators</text>
+                      <path class="diagram-link" d="M210 118L286 158" marker-end="url(#rig-arrow)"/><path class="diagram-link" d="M210 284L286 212" marker-end="url(#rig-arrow)"/>
+                      <path class="diagram-link" d="M474 158L550 118" marker-end="url(#rig-arrow)"/><path class="diagram-link" d="M474 212L550 284" marker-end="url(#rig-arrow)"/>
+                      <path class="diagram-link" d="M380 231L380 276" marker-end="url(#rig-arrow)"/>
+                    </svg>
+                    <figcaption>Conceptual view of the CharacterRig composition and its swappable responsibilities.</figcaption>
+                  </figure>
+                </section>
+                <section class="case-block"><h4>Outcome</h4><p>The first-semester work established core quest, dialogue, persistence, and encounter foundations for the capstone. The posts below are historical project documentation; they are not updates on the current refactor.</p></section>
+                <section class="case-block"><h4>First-semester devlogs</h4><p class="case-note">Project history written during the first semester of development.</p>
+                  <ul class="devlog-list">
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/818466/lance-harrington-introduction" target="_blank" rel="noreferrer">Introduction <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/817342/lance-harrington-milestone-one-part-one-enemy-ai" target="_blank" rel="noreferrer">Milestone 1, part 1: Enemy AI <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/817504/lance-harrington-milestone-one-part-two-audio-system" target="_blank" rel="noreferrer">Milestone 1, part 2: Audio system <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/818367/lance-harrington-milestone-2-part-1-preparing-for-a-questing-system" target="_blank" rel="noreferrer">Milestone 2, part 1: Preparing for a questing system <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/823860/lance-harrington-milestone-2-part-2-questing-and-dialog" target="_blank" rel="noreferrer">Milestone 2, part 2: Questing and dialogue <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/837296/lance-harrington-milestone-3-part-1-save-system" target="_blank" rel="noreferrer">Milestone 3, part 1: Save system <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/839979/lance-harrington-milestone-3-part-enemies-and-portals" target="_blank" rel="noreferrer">Milestone 3: Enemies and portals <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="https://strayife.itch.io/iron-echos/devlog/842364/lance-harrington-modeling-for-the-semester" target="_blank" rel="noreferrer">Modeling for the semester <span aria-hidden="true">↗</span></a></li>
+                  </ul>
+                </section>
+                <section class="case-block"><h4>Project overview</h4><p>The overview video is loaded only after you choose to play it. A direct YouTube link remains available.</p>
+                  <div class="video-shell"><button class="video-load" type="button" data-load-video data-video-id="hOvUJcbdLDA" hidden>Load and play project overview</button></div>
+                  <a class="project-link" href="https://youtu.be/hOvUJcbdLDA" target="_blank" rel="noreferrer">Open overview on YouTube <span aria-hidden="true">↗</span></a>
+                </section>
+                <div class="case-public-links"><a href="https://strayife.itch.io/iron-echos" target="_blank" rel="noreferrer">Play / view the project <span aria-hidden="true">↗</span></a><a href="https://strayife.itch.io/iron-echos/devlog" target="_blank" rel="noreferrer">Visit the project devlog <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="gameplay ai">
+          <div class="project-visual visual-echo has-cover"><span class="visual-kicker">STEALTH / PURSUIT</span><img class="project-cover" src="assets/projects/echoes-of-chaos-enemy.jpg" alt="Zombie enemy in the foggy castle environment from Echoes of Chaos" loading="lazy" decoding="async"><span class="visual-caption">02 — ENEMY BEHAVIOR</span></div>
+          <div class="project-body"><div class="project-topline"><span>Released · Programmer · 2-person team</span><span class="project-index">02 / 08</span></div><h3>Echoes of Chaos</h3><p>A first-person stealth horror game set in an abandoned castle. I programmed enemy behaviors and player interactions that support stealth, pursuit, and light-based combat.</p><ul class="contribution-list"><li>State-machine zombie AI with field-of-view sensing</li><li>A* navigation for a pursuing tank enemy</li><li>Configurable player controller and combat interactions</li></ul><div class="tag-row"><span>Unity</span><span>C#</span><span>A* pathfinding</span></div><a class="project-link" href="https://strayife.itch.io/echos-of-chaos" target="_blank" rel="noreferrer">Play the game <span aria-hidden="true">↗</span></a>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A small team stealth-horror project centered on readable enemy pursuit and player options.</p><figure class="case-image"><img src="assets/projects/echoes-of-chaos-enemy.jpg" alt="Zombie enemy in the foggy castle environment from Echoes of Chaos" loading="lazy" decoding="async"><figcaption>Enemy encounter in the castle environment</figcaption></figure><div class="case-facts"><p><span>Role</span>Gameplay programmer</p><p><span>Team</span>Two-person team</p><p><span>Technology</span>Unity, C#, A* pathfinding</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Implemented state-machine enemy behavior with field-of-view sensing.</li><li>Set up A* navigation for a pursuing enemy.</li><li>Built configurable player movement and combat interactions.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A released playable project demonstrating stealth, pursuit, and light-based combat interactions.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://strayife.itch.io/echos-of-chaos" target="_blank" rel="noreferrer">Open Echoes of Chaos on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="gameplay ai systems">
+          <div class="project-visual visual-ethereal has-cover"><span class="visual-kicker">QUEST / DIALOGUE</span><img class="project-cover" src="assets/projects/ethereal-armageddon-quest.jpg" alt="Ethereal Armageddon quest objective in a nighttime village scene" loading="lazy" decoding="async"><span class="visual-caption">03 — MODULAR CONTENT</span></div>
+          <div class="project-body"><div class="project-topline"><span>In development · Lead programmer · 2-person team</span><span class="project-index">03 / 08</span></div><h3>Ethereal Armageddon</h3><p>A two-person RPG vertical slice focused on quests and exploration. I handled about 90% of the programming and built a modular quest-and-dialogue system for new content.</p><ul class="contribution-list"><li>Reusable quest and dialogue architecture</li><li>Third-person controller with Cinemachine</li><li>Target lock-on and state-based enemy AI</li></ul><div class="tag-row"><span>Unity</span><span>C#</span><span>ScriptableObjects</span></div><a class="project-link" href="https://wickedsomeone.itch.io/etherial-armageddon" target="_blank" rel="noreferrer">Project page <span aria-hidden="true">↗</span></a>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A two-person RPG vertical slice where reusable quest content and exploration systems were central to the work.</p><figure class="case-image"><img src="assets/projects/ethereal-armageddon-quest.jpg" alt="Active kill-rats and flower-gathering objectives shown in Ethereal Armageddon" loading="lazy" decoding="async"><figcaption>Quest objectives displayed in a nighttime playtest</figcaption></figure><div class="case-facts"><p><span>Role</span>Lead programmer</p><p><span>Team</span>Two-person team</p><p><span>Technology</span>Unity, C#, Cinemachine, ScriptableObjects</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Built modular quest and dialogue architecture.</li><li>Implemented a third-person controller and target lock-on.</li><li>Created state-based enemy AI.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Established reusable gameplay and narrative systems for the vertical slice.</p></section><section class="case-block"><h4>Project page</h4><p><a href="https://wickedsomeone.itch.io/etherial-armageddon" target="_blank" rel="noreferrer">Open Ethereal Armageddon on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="systems gameplay">
+          <div class="project-visual visual-modular" aria-hidden="true"><span class="visual-kicker">UNITY 6 / SYSTEMS</span><div class="module-stack"><span>INPUT</span><b>RIG</b><span>STATE</span><i>+</i></div><span class="visual-caption">04 — COMPOSABLE ARCHITECTURE</span></div>
+          <div class="project-body"><div class="project-topline"><span>Early-stage · Individual project</span><span class="project-index">04 / 08</span></div><h3>Modular Boss Fight System</h3><p>An exploration of composable character architecture for action combat, built around a CharacterRig and small, swappable operators.</p><ul class="contribution-list"><li>Interface-based movement, animation, camera, and input operators</li><li>State factory for movement and attack states</li><li>Playable character and BossFight test scene documented</li></ul><div class="tag-row"><span>Unity 6</span><span>C#</span><span>Input System</span></div>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A systems experiment in splitting player responsibilities into focused, replaceable operators.</p><div class="case-facts"><p><span>Role</span>Solo developer</p><p><span>Team</span>Individual project</p><p><span>Technology</span>Unity 6, C#, Unity Input System</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Explored interface-based movement, animation, camera, and input operators.</li><li>Built a state factory for player movement and attack states.</li><li>Documented a playable character and BossFight test scene.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A focused architecture prototype that informed the modular CharacterRig work currently in progress on Iron Echoes.</p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="gameplay">
+          <div class="project-visual visual-photo has-cover"><span class="visual-kicker">INTERACTIVE SHOWCASE</span><img class="project-cover" src="assets/projects/photogrammetry-hallway.jpg" alt="Cellphone-scanned hallway recreated as a 3D game environment" loading="lazy" decoding="async"><span class="visual-caption">05 — PHOTOGRAMMETRY</span></div>
+          <div class="project-body"><div class="project-topline"><span>Released · Lead programmer · 2-person team</span><span class="project-index">05 / 08</span></div><h3>Photogrammetry Game</h3><p>A short interactive experience built around a cellphone-scanned hallway. I led programming and developed the movement, interaction, and challenge logic.</p><ul class="contribution-list"><li>Implemented a photogrammetry-captured environment</li><li>Scripted jumping and particle-avoidance challenges</li><li>Built item-placement and interaction logic</li></ul><div class="tag-row"><span>Unity</span><span>C#</span><span>Photogrammetry</span></div><a class="project-link" href="https://wickedsomeone.itch.io/photogrammetry-game" target="_blank" rel="noreferrer">Play the game <span aria-hidden="true">↗</span></a>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A short playable showcase that puts a real scanned hallway at the center of the experience.</p><figure class="case-image"><img src="assets/projects/photogrammetry-hallway.jpg" alt="Scanned hallway recreated as a playable environment" loading="lazy" decoding="async"><figcaption>Cellphone photogrammetry capture inside the game</figcaption></figure><div class="case-facts"><p><span>Role</span>Lead programmer</p><p><span>Team</span>Two-person team</p><p><span>Technology</span>Unity, C#, photogrammetry</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Integrated a cellphone-scanned environment.</li><li>Scripted jumping and particle-avoidance challenges.</li><li>Built item-placement and interaction logic.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Delivered a concise interactive experience built around a captured real-world space.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://wickedsomeone.itch.io/photogrammetry-game" target="_blank" rel="noreferrer">Open the Photogrammetry Game on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="tools ai systems">
+          <div class="project-visual visual-editor" aria-hidden="true"><span class="visual-kicker">UNITY EDITOR / LEVEL TOOLS</span><div class="editor-canvas"><span class="editor-wall wall-a"></span><span class="editor-wall wall-b"></span><span class="editor-wall wall-c"></span><span class="editor-node"></span><span class="editor-handle handle-a"></span><span class="editor-handle handle-b"></span><span class="editor-handle handle-c"></span></div><span class="visual-caption">06 — CUSTOM EDITOR TOOLS</span></div>
+          <div class="project-body"><div class="project-topline"><span>Game 445 · Unity editor tools</span><span class="project-index">06 / 08</span></div><h3>Influence Game Dev Kit</h3><p>A Unity project featuring a custom wall-and-door layout tool, built to make level construction faster and more consistent.</p><ul class="contribution-list"><li>Added a custom inspector for extending layouts straight, left, or right</li><li>Automated wall and door placement with orientation-aware positioning</li><li>Built enemy patrol, chase, and attack behaviors</li></ul><div class="tag-row"><span>Unity</span><span>C#</span><span>Editor scripting</span></div>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A Unity project pairing level-building tools with enemy behavior to support faster scene iteration.</p><div class="case-facts"><p><span>Role</span>Gameplay and tools programmer</p><p><span>Team</span>Course project</p><p><span>Technology</span>Unity, C#, editor scripting</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Added a custom inspector for extending layouts straight, left, or right.</li><li>Automated wall and door placement with orientation-aware positioning.</li><li>Built enemy patrol, chase, and attack behaviors.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Combined reusable level-layout tooling with behavior work in a course project.</p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="gameplay systems">
+          <div class="project-visual visual-bastion has-cover"><span class="visual-kicker">UNITY / TOWER DEFENSE</span><img class="project-cover" src="assets/projects/the-last-bastion-defense.jpg" alt="Tower-defense map with a winding enemy route, tower selection buttons, and castle status HUD" loading="lazy" decoding="async"><span class="visual-caption">07 — DEFENSE SYSTEMS</span></div>
+          <div class="project-body"><div class="project-topline"><span>GameDev.tv Game Jam 2024 · 3-person team</span><span class="project-index">07 / 08</span></div><h3>The Last Bastion</h3><p>A tower-defense game built by a three-person team in a 10-day jam. I created the 3D art, designed the map layout, and built visual effects for attacks and destruction.</p><ul class="contribution-list"><li>Created the game's 3D art assets</li><li>Designed the map route and tower-placement layout</li><li>Built custom particle effects and shaders for combat feedback</li></ul><div class="tag-row"><span>Unity</span><span>Blender / Maya</span><span>VFX Graph</span><span>Shader Graph</span></div><a class="project-link" href="https://strayife.itch.io/thelastbaston" target="_blank" rel="noreferrer">Play on itch.io <span aria-hidden="true">↗</span></a>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A three-person tower-defense game made during the 10-day GameDev.tv Game Jam 2024.</p><figure class="case-image"><img src="assets/projects/the-last-bastion-defense.jpg" alt="Tower defense prototype showing seven tower choices and castle health" loading="lazy" decoding="async"><figcaption>Tower selection and castle status in the prototype</figcaption></figure><div class="case-facts"><p><span>Role</span>3D artist, level designer, and VFX</p><p><span>Team</span>Three developers</p><p><span>Technology</span>Unity, Blender / Maya, VFX Graph, Shader Graph</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Created the 3D art assets used in the game.</li><li>Designed the map layout to balance difficulty with tower placement.</li><li>Built particle effects and shaders to communicate attacks and destruction.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Completed as the team's first game-jam project. The captured build shows seven tower choices, castle and forcefield health, gold tracking, and the defense map.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://strayife.itch.io/thelastbaston" target="_blank" rel="noreferrer">Open The Last Bastion on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-card data-categories="gameplay systems">
+          <div class="project-visual visual-car has-cover"><span class="visual-kicker">UNITY / VEHICLE SYSTEMS</span><img class="project-cover" src="assets/projects/physics-car-state-machine.jpg" alt="Low-poly car in a Unity physics test scene" loading="lazy" decoding="async"><span class="visual-caption">08 — STATE LIFECYCLE</span></div>
+          <div class="project-body"><div class="project-topline"><span>Gameplay systems · Prototype</span><span class="project-index">08 / 08</span></div><h3>Physics-Based Car State Machine</h3><p>A Unity vehicle prototype pairing a low-poly car test scene with a reusable state lifecycle for frame and physics updates.</p><ul class="contribution-list"><li>State lifecycle with enter and exit hooks</li><li>Separate frame-update and fixed-update callbacks</li><li>Vehicle test scene for physics-driven movement</li></ul><div class="tag-row"><span>Unity</span><span>C#</span><span>Physics</span><span>State machines</span></div>
+            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+            <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A small vehicle-control prototype built to explore how state lifecycle methods can separate gameplay updates from physics ticks.</p><figure class="case-image"><img src="assets/projects/physics-car-state-machine.jpg" alt="Low-poly car in a Unity physics test scene" loading="lazy" decoding="async"><figcaption>Vehicle test scene</figcaption></figure><div class="case-facts"><p><span>Role</span>Gameplay systems programming</p><p><span>Team</span>Not identified in the screenshot set</p><p><span>Technology</span>Unity, C#, physics, state machines</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Defined a state base class with Enter and Exit lifecycle hooks.</li><li>Separated per-frame updates from fixed physics updates.</li><li>Used a car test scene to explore physics-based vehicle behavior.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A vehicle prototype paired with a reusable state lifecycle for gameplay logic.</p></section></div></details>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">Project source repositories are private; public builds and project history are linked where available.</p>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="section-wrap about-grid">
+        <div class="about-heading"><p class="eyebrow">A little about me</p><h2 id="about-title">Curious by nature.<br><span>Systematic by design.</span></h2><a class="text-link" href="https://github.com/WickedSomeone" target="_blank" rel="noreferrer">More on GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="about-copy"><p class="about-lede">I’m an early-career gameplay programmer with a B.S. in Simulation and Game Design from the University of Baltimore.</p><p>I specialized in programming and development, with a minor in mobile app development. My path into game development started with web experiments and coursework, then grew into focused work in Unity and C#.</p><p>I enjoy the space where clear architecture meets player feel: enemy perception, movement states, quest logic, and interactions that make a world respond.</p><div class="education-line"><span class="education-icon" aria-hidden="true">✳</span><span><strong>B.S. Simulation and Game Design</strong><small>University of Baltimore · 2025</small></span></div></div>
       </div>
     </section>
 
-    <section id="skills" class="section alt">
-      <div class="container">
-        <h2>Skills</h2>
-        <div class="skill-grid" id="skill-grid"></div>
+    <section class="skills-section section-wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading skills-heading"><div><p class="eyebrow">Tools of the trade <span class="heading-rule"></span></p><h2 id="skills-title">What I bring to a team.</h2></div><p class="section-intro">A toolkit built around gameplay programming, rapid iteration, and readable systems.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Gameplay</h3><p>Player controllers, combat interactions, and responsive moment-to-moment systems.</p><div class="tag-row"><span>C#</span><span>Unity 6</span><span>Input System</span><span>Cinemachine</span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>AI &amp; behavior</h3><p>State-driven enemies, perception, navigation, and behavior that communicates intent.</p><div class="tag-row"><span>State machines</span><span>Enemy AI</span><span>A*</span><span>Field of view</span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Systems &amp; tools</h3><p>Composable architecture and content-friendly systems that support iteration.</p><div class="tag-row"><span>ScriptableObjects</span><span>Git</span><span>Shader Graph</span><span>Blender</span></div></article>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <p class="section-note">Each project explains the problem, my role, the tech used and the outcome.</p>
-        <p class="section-note">Several GitHub source repositories are private and are labeled as such. Replace them with public links before sharing this portfolio with hiring teams.</p>
-        <div class="project-grid" id="project-grid"></div>
-      </div>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-wrap contact-inner"><div><p class="eyebrow"><span class="status-dot"></span> Let’s build something players remember</p><h2 id="contact-title">Looking for my next<br>gameplay challenge.</h2><p class="contact-copy">I’m seeking an entry-level gameplay or gameplay-systems role. If you’re building a team, I’d love to talk.</p><a class="button button-accent" href="mailto:Lancewharrington@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div><div class="contact-links"><a href="mailto:Lancewharrington@gmail.com">Email <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/lancewharrington/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/WickedSomeone" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://wickedsomeone.itch.io/" target="_blank" rel="noreferrer">itch.io <span aria-hidden="true">↗</span></a><a href="https://wickedsomeone.github.io/assets/Lance-Harrington-Resume.pdf">Résumé <span aria-hidden="true">↗</span></a></div></div>
     </section>
-
-    <section id="education" class="section alt">
-      <div class="container">
-        <h2>Education &amp; Certification</h2>
-        <div class="edu-grid" id="edu-grid"></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container narrow">
-        <h2>Let's talk</h2>
-        <p>I'm looking for my first gameplay or gameplay-systems role. Reach out or take a look at my work.</p>
-        <div class="cta-row" id="contact-links"></div>
-      </div>
-    </section>
-
-    <noscript><p class="container">This portfolio needs JavaScript enabled to display its content.</p></noscript>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">© <span id="year"></span> <span id="footer-name"></span></div>
-  </footer>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="wordmark footer-brand" href="#top"><span class="wordmark-mark">LH</span><span>Lance Harrington</span></a><span>Gameplay Programmer · Unity / C#</span><span>© <span id="year">2026</span> Lance Harrington</span></div></footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><div><p class="eyebrow">Project case study</p><h2 id="dialog-title">Project details</h2></div><button class="dialog-close" type="button" data-dialog-close aria-label="Close project details">×</button></div>
+    <div class="dialog-content" data-dialog-content></div>
+  </dialog>
 </body>
 </html>
+
