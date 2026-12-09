@@ -21,12 +21,20 @@
     activeFilter = filter;
     let visible = 0;
 
-    cards.forEach((card) => {
-      const categories = (card.dataset.categories || '').split(/\s+/);
-      const matches = filter === 'all' || categories.includes(filter);
-      card.hidden = !matches;
-      if (matches) visible += 1;
-    });
+    const update = () => {
+      cards.forEach((card) => {
+        const categories = (card.dataset.categories || '').split(/\s+/);
+        const matches = filter === 'all' || categories.includes(filter);
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+    };
+    if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.startViewTransition(update);
+      visible = cards.filter((card) => filter === 'all' || (card.dataset.categories || '').split(/\s+/).includes(filter)).length;
+    } else {
+      update();
+    }
 
     filters.forEach((button) => {
       const isActive = button.dataset.filter === filter;
