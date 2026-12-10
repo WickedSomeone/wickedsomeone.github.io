@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lance William Harrington — Résumé</title>
+<style>
+  @font-face { font-family: Manrope; font-weight: 400; src: url(fonts/manrope-latin-400-normal.woff2); }
+  @font-face { font-family: Manrope; font-weight: 600; src: url(fonts/manrope-latin-600-normal.woff2); }
+  @font-face { font-family: Manrope; font-weight: 700; src: url(fonts/manrope-latin-700-normal.woff2); }
+  @font-face { font-family: Manrope; font-weight: 800; src: url(fonts/manrope-latin-800-normal.woff2); }
+  @font-face { font-family: "DM Mono"; font-weight: 400; src: url(fonts/dm-mono-latin-400-normal.woff2); }
+  @font-face { font-family: "DM Mono"; font-weight: 500; src: url(fonts/dm-mono-latin-500-normal.woff2); }
+
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --paper: #FBF8F1; --side: #F1EADC; --ink: #27251F; --body: #3F3A31; --muted: #5E584D; --amber: #8F5710; --amber-fill: #D59B49; --line: #DCD2BF; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); }
+  html { height: 11in; overflow: hidden; }
+  main li, .more p { font-size: 8.8pt; }
+  body { width: 8.5in; height: 11in; overflow: hidden; font: 400 8.5pt/1.42 Manrope, sans-serif; color: var(--body); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding: .42in .5in .2in; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid var(--amber-fill); }
+  h1 { margin: 0; font-size: 25pt; line-height: 1.05; letter-spacing: -.03em; font-weight: 800; color: var(--ink); }
+  .role { margin: 6px 0 0; font: 500 8.5pt "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); }
+  .status { max-width: 2.3in; text-align: right; font: 400 7.5pt/1.5 "DM Mono", monospace; color: var(--muted); }
+  .status b { display: block; color: var(--ink); font-weight: 500; }
+
+  .layout { display: grid; grid-template-columns: 2.45in 1fr; height: calc(11in - 1.12in); }
+  aside { background: var(--side); padding: .22in .26in .2in .5in; }
+  main { padding: .22in .5in .2in .3in; }
+
+  h2 { margin: 0 0 5px; font: 500 7.5pt "DM Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); display: flex; align-items: center; gap: 7px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  section + section { margin-top: 11px; }
+
+  .contact p { margin: 0 0 2.5px; font: 400 7.4pt/1.35 "DM Mono", monospace; color: var(--body); overflow-wrap: anywhere; }
+  .skill { margin-bottom: 6px; }
+  .skill b { display: block; font-weight: 700; font-size: 7.8pt; color: var(--ink); margin-bottom: 1px; }
+  .skill span { font-size: 7.8pt; line-height: 1.4; color: var(--body); }
+  .edu b, .cert b { display: block; font-weight: 700; color: var(--ink); font-size: 8.4pt; line-height: 1.3; }
+  .edu p, .cert p { margin: 1px 0 0; font-size: 7.9pt; color: var(--body); }
+  .date { font: 400 7.3pt "DM Mono", monospace; color: var(--muted); }
+  .date a { color: var(--amber); }
+
+  .summary { margin: 0; font-size: 8.8pt; line-height: 1.5; color: var(--ink); }
+  .project { margin-bottom: 9px; break-inside: avoid; }
+  .project h3 { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 9.6pt; letter-spacing: -.01em; font-weight: 800; color: var(--ink); }
+  .project h3 em { font: 400 7.1pt "DM Mono", monospace; font-style: normal; color: var(--muted); white-space: nowrap; }
+  .meta { margin: 1px 0 2px; font: 500 7.3pt "DM Mono", monospace; color: var(--amber); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { position: relative; padding-left: 10px; margin-bottom: 1.8px; }
+  li::before { content: ""; position: absolute; left: 0; top: .55em; width: 4px; height: 4px; border-radius: 50%; background: var(--amber-fill); }
+  .links { margin: 2px 0 0; font: 400 7.2pt "DM Mono", monospace; color: var(--muted); }
+  .links a, .inline-link { color: var(--amber); font-weight: 500; border-bottom: 1px solid var(--line); }
+  .inline-link { font: 500 7.2pt "DM Mono", monospace; }
+  .more p { margin: 0 0 2.5px; }
+  .more b { color: var(--ink); }
+  .note { margin: 6px 0 0; font: 400 7pt "DM Mono", monospace; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Lance William Harrington</h1>
+    <p class="role">Gameplay Programmer · Unity / C#</p>
+  </div>
+  <div class="status"><b>Seeking entry-level gameplay or gameplay-systems roles</b>Essex, Maryland</div>
+</header>
+
+<div class="layout">
+  <aside>
+    <section class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:Lancewharrington@gmail.com">Lancewharrington@gmail.com</a></p>
+      <p><a href="https://wickedsomeone.github.io/">wickedsomeone.github.io</a></p>
+      <p><a href="https://github.com/WickedSomeone">github.com/WickedSomeone</a></p>
+      <p><a href="https://www.linkedin.com/in/lancewharrington/">linkedin.com/in/lancewharrington</a></p>
+      <p><a href="https://wickedsomeone.itch.io/">wickedsomeone.itch.io</a></p>
+    </section>
+
+    <section>
+      <h2>Technical skills</h2>
+      <div class="skill"><b>Languages &amp; data</b><span>C#, Java, C++, SQL, JSON, XML</span></div>
+      <div class="skill"><b>Game dev &amp; graphics</b><span>Unity 6 (URP), New Input System, ScriptableObjects, Cinemachine, Shader Graph, VFX Graph, Animator, Terrain Tools, Blender, Photogrammetry, Unreal Engine (foundational)</span></div>
+      <div class="skill"><b>Gameplay &amp; systems</b><span>Decoupled architecture, SOLID, interface-driven design, generics, object-pooled FSMs, A* pathfinding, FOV detection, target lock-on, combat colliders, CharacterController physics, enemy AI, multi-phase bosses, quest/dialogue systems, JSON save and reflection serialization, delta-time game loops</span></div>
+      <div class="skill"><b>Mobile &amp; backend</b><span>Android Studio (SDK, XML layouts, app lifecycle, local SQLite/JSON), PostgreSQL, SQLite, SQL Server, JDBC, JavaFX</span></div>
+      <div class="skill"><b>Production &amp; tools</b><span>GDDs, prototyping, vertical slices, milestones, playtesting, cross-disciplinary collaboration, designer tooling, Git, GitHub (Git LFS), Visual Studio 2022/2026, VS Code, IntelliJ IDEA, Gradle</span></div>
+    </section>
+
+    <section class="edu">
+      <h2>Education</h2>
+      <b>B.S., Simulation and Game Design</b>
+      <p>University of Baltimore</p>
+      <p>Programming and development; minor in mobile app development</p>
+      <p class="date">Graduated June 2025</p>
+    </section>
+
+    <section class="cert">
+      <h2>Certification</h2>
+      <b>Unity Certified Associate: Programmer</b>
+      <p>Unity Technologies</p>
+      <p class="date">June 11, 2025 · <a href="https://cp.certmetrics.com/Unity/en/public/verify/credential">Verify credential</a></p>
+    </section>
+  </aside>
+
+  <main>
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">Gameplay programmer with a B.S. in Simulation and Game Design and a Unity Certified Associate: Programmer credential. Unity/C# project experience spans enemy AI, pathfinding, quest/dialogue, character control, combat, save systems, and editor tooling.</p>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+
+      <div class="project">
+        <h3>Iron Echoes: Zenith’s Uprising <em>Capstone · 5-person team</em></h3>
+        <p class="meta">Unity · C# · Blender · Shader Graph · Git</p>
+        <ul>
+          <li>Developed quest/dialogue, scene-transition, and JSON save systems (quests, player progression, settings, world state, inventory), plus enemy AI/audio and final-boss mechanics for a five-person action-RPG capstone that reached a playable but unfinished prototype.</li>
+          <li>Modeled five interactable NPCs in Blender and built a selected-character outline shader in Shader Graph.</li>
+        </ul>
+        <p class="links"><a href="https://strayife.itch.io/iron-echos">Project page</a> · <a href="https://youtu.be/hOvUJcbdLDA">Overview</a> · <a href="https://youtu.be/0AzWA-kEvyI">Quest-system test</a> · <a href="https://youtu.be/u0To27jlDU0">Boss battle test</a></p>
+      </div>
+
+      <div class="project">
+        <h3>Echoes of Chaos <em>Released · 2-person team</em></h3>
+        <p class="meta">Unity · C# · A* · state machines</p>
+        <ul>
+          <li>Implemented zombie state-machine AI with field-of-view sensing and A* tank pursuit.</li>
+          <li>Built a configurable controller, pickups, bomb throwing, and light-based combat for a released three-environment stealth-horror game.</li>
+        </ul>
+        <p class="links"><a href="https://strayife.itch.io/echos-of-chaos">Play on itch.io</a></p>
+      </div>
+
+      <div class="project">
+        <h3>Ethereal Armageddon <em>In development · Lead programmer</em></h3>
+        <p class="meta">Unity · C# · Cinemachine · ScriptableObjects</p>
+        <ul>
+          <li>Wrote about 90% of the code for a two-person RPG vertical slice, including ScriptableObject quest/dialogue systems built for reusable content.</li>
+          <li>Built a Cinemachine third-person controller, target lock-on, and state-machine enemy AI; developed terrain, water, and mountain geometry.</li>
+        </ul>
+        <p class="links"><a href="https://wickedsomeone.itch.io/etherial-armageddon">Project page</a></p>
+      </div>
+
+      <div class="project">
+        <h3>Modular Boss Fight System <em>Early stage · Individual</em></h3>
+        <p class="meta">Unity 6 · C#</p>
+        <ul>
+          <li>Built a CharacterRig with interface-based movement, animation, camera, and input operators and a state factory for free-look, strafe, jump, fall, and attack states; boss AI is not yet implemented.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Influence Game Dev Kit <em>Game 445 · Editor tools</em></h3>
+        <p class="meta">Unity · C# · custom inspectors</p>
+        <ul>
+          <li>Built a wall-and-door level-layout tool with a custom inspector that extends layouts straight, left, or right and auto-places pieces with orientation-aware positioning; added enemy patrol, chase, and attack behaviors.</li>
+        </ul>
+      </div>
+
+      <div class="project more">
+        <h3>Additional projects</h3>
+        <p class="meta">Unity</p>
+        <p><b>The Last Bastion</b> (GameDev.tv Game Jam 2024, 3-person team): designed the map layout, created the 3D art, and built custom VFX and shaders for a 10-day tower-defense game. <a class="inline-link" href="https://strayife.itch.io/thelastbaston">Play</a></p>
+        <p><b>Photogrammetry Game</b> (2-person team): led programming for a cellphone-scanned environment, implementing movement, interactions, and puzzle mechanics. <a class="inline-link" href="https://wickedsomeone.itch.io/photogrammetry-game">Play</a></p>
+        <p><b>Physics-Based Car State Machine</b>: prototype with a reusable state lifecycle that separates frame updates from fixed physics updates.</p>
+      </div>
+      <p class="note">Source repositories are private; public builds and project history are linked where available.</p>
+    </section>
+  </main>
+</div>
+</body>
+</html>
