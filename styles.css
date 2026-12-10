@@ -252,7 +252,7 @@ button { color: inherit; }
 
 .skills-section { padding-top: 100px; padding-bottom: 105px; }
 .skills-heading { margin-bottom: 30px; }
-.skills-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; }
+.skills-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; align-items: start; }
 .skills-grid .skill-card { grid-column: span 2; }
 .skills-grid .skill-card:nth-child(n+4) { grid-column: span 3; }
 .skill-card { min-height: 0; padding: 22px 21px; background: var(--surface); border: 1px solid var(--line); }
