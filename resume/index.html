@@ -81,7 +81,7 @@
 
     <section>
       <h2>Technical skills</h2>
-      <div class="skill"><b>Languages &amp; data</b><span>C#, Java, C++, SQL, JSON, XML</span></div>
+      <div class="skill"><b>Languages &amp; data</b><span>C#, Java, C++, Lua, SQL, JSON, XML</span></div>
       <div class="skill"><b>Game dev &amp; graphics</b><span>Unity 6 (URP), New Input System, ScriptableObjects, Cinemachine, Shader Graph, VFX Graph, Animator, Terrain Tools, Blender, Photogrammetry, Unreal Engine (foundational)</span></div>
       <div class="skill"><b>Gameplay &amp; systems</b><span>Decoupled architecture, SOLID, interface-driven design, generics, object-pooled FSMs, A* pathfinding, FOV detection, target lock-on, combat colliders, CharacterController physics, enemy AI, multi-phase bosses, quest/dialogue systems, JSON save and reflection serialization, delta-time game loops</span></div>
       <div class="skill"><b>Mobile &amp; backend</b><span>Android Studio (SDK, XML layouts, app lifecycle, local SQLite/JSON), PostgreSQL, SQLite, SQL Server, JDBC, JavaFX</span></div>
@@ -118,7 +118,7 @@
         <p class="meta">Unity · C# · Blender · Shader Graph · Git</p>
         <ul>
           <li>Built a modular quest system (four quest types), an NPC/tutorial dialogue system, and an interface-based JSON save system integrated across quests, leveling, audio, inventory, and doors for a five-person action-RPG capstone.</li>
-          <li>Engineered a multi-phase ScriptableObject boss fight, multi-pattern enemy AI, a sound manager with pitch variation, and refactored portal/respawn and UI navigation systems.</li>
+          <li>Engineered a multi-phase ScriptableObject boss fight, multi-pattern enemy AI, a sound manager with pitch variation, and refactored portal/respawn and UI navigation systems; created lightning and fire particle effects for boss weapons and area attacks.</li>
           <li>Modeled five characters in Blender (three new, two reworked), created opening and transition cutscenes, edited animations, and built an interactable highlight effect.</li>
         </ul>
         <p class="links"><a href="https://strayife.itch.io/iron-echos">Project page</a> · <a href="https://youtu.be/hOvUJcbdLDA">Overview</a> · <a href="https://youtu.be/0AzWA-kEvyI">Quest-system test</a> · <a href="https://youtu.be/u0To27jlDU0">Boss battle test</a></p>
@@ -129,7 +129,7 @@
         <p class="meta">Unity · C# · A* · state machines</p>
         <ul>
           <li>Implemented zombie state-machine AI with field-of-view sensing and A* tank pursuit.</li>
-          <li>Built a configurable controller, pickups, bomb throwing, and light-based combat for a released three-environment stealth-horror game.</li>
+          <li>Built a configurable controller, pickups, crouching, bomb throwing, a key-and-lock system, and light-based combat for a released three-environment stealth-horror game.</li>
         </ul>
         <p class="links"><a href="https://strayife.itch.io/echos-of-chaos">Play on itch.io</a></p>
       </div>
@@ -139,7 +139,7 @@
         <p class="meta">Unity · C# · Cinemachine · ScriptableObjects</p>
         <ul>
           <li>Wrote about 90% of the code for a two-person RPG vertical slice, including ScriptableObject quest/dialogue systems built for reusable content.</li>
-          <li>Built a Cinemachine third-person controller, target lock-on, and state-machine enemy AI; developed terrain, water, and mountain geometry.</li>
+          <li>Built a Cinemachine third-person controller, target lock-on, and state-machine enemy AI with NavMesh; built the audio manager, menus, and NPC setup; created Shader Graph water and fire and developed terrain and mountain geometry.</li>
         </ul>
         <p class="links"><a href="https://wickedsomeone.itch.io/etherial-armageddon">Project page</a></p>
       </div>
@@ -148,7 +148,7 @@
         <h3>Modular Boss Fight System <em>Early stage · Individual</em></h3>
         <p class="meta">Unity 6 · C#</p>
         <ul>
-          <li>Built a CharacterRig with interface-based movement, animation, camera, and input operators and a state factory for free-look, strafe, jump, fall, and attack states; boss AI is not yet implemented.</li>
+          <li>Built a CharacterRig with interface-based movement, animation, camera, and input operators and a state factory for free-look, strafe, jump, fall, dodge-roll, and attack states with animator sync, a shoulder camera, and a jump buffer; boss AI is not yet implemented.</li>
         </ul>
       </div>
 
