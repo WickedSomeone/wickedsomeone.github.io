@@ -64,29 +64,11 @@ button { color: inherit; }
 .hero-meta span, .tag-row span { font: 400 12px var(--mono); letter-spacing: .025em; }
 .hero-meta span { padding: 7px 10px; border: 1px solid var(--line); color: var(--muted); }
 
-.hero-art { height: 385px; position: relative; overflow: hidden; border: 1px solid var(--line); background: var(--field); background-image: linear-gradient(rgba(39,37,31,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(39,37,31,.055) 1px, transparent 1px); background-size: 31px 31px; }
-.hero-art:after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 48% 46%, transparent 10%, color-mix(in srgb, var(--field) 65%, transparent) 80%); pointer-events: none; }
-.art-orbit { position: absolute; border: 1px solid rgba(39,37,31,.15); border-radius: 50%; z-index: 1; }
-.orbit-one { width: 320px; height: 320px; left: calc(50% - 160px); top: 22px; }
-.orbit-two { width: 230px; height: 230px; left: calc(50% - 115px); top: 67px; border-style: dashed; }
-.art-crosshair { position: absolute; left: 48%; top: 48%; font: 20px var(--mono); color: var(--body-text); z-index: 2; }
-.art-card { position: absolute; z-index: 3; background: color-mix(in srgb, var(--surface) 94%, transparent); border: 1px solid rgba(39,37,31,.14); box-shadow: 0 18px 40px rgba(25,22,18,.08); }
-.art-card-main { width: 230px; height: 172px; left: calc(50% - 115px); top: 100px; padding: 17px 18px; }
-.art-label, .art-mono { font: 400 12px var(--mono); letter-spacing: .07em; color: var(--muted); }
-.art-card-main strong { display: block; font-size: 28px; letter-spacing: -.06em; margin: 5px 0 6px; }
-.state-line { height: 23px; display: flex; align-items: center; gap: 5px; }
-.state-line i { display: block; height: 5px; width: 36px; background: var(--line); }
-.state-line i:first-child, .state-line i:nth-child(2) { background: var(--amber-fill); }
-.art-mono { font-size: 11px; letter-spacing: 0; }
-.art-card-small { left: 30px; bottom: 34px; padding: 11px 12px; display: flex; align-items: center; gap: 9px; font-size: 12px; background: var(--surface); }
-.art-card-small b { font: 500 11px var(--mono); color: var(--amber-ink); padding: 4px 5px; background: var(--tint); }
-.pulse { height: 6px; width: 6px; box-shadow: none; }
-.art-node { position: absolute; z-index: 2; padding: 7px 9px; background: var(--amber-fill); color: var(--on-amber); font: 500 11px var(--mono); letter-spacing: .06em; }
-.node-a { left: 74px; top: 76px; }
-.node-b { right: 42px; bottom: 70px; }
-.art-connectors { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; fill: none; stroke: #9D753E; stroke-width: 1.4; stroke-dasharray: 4 5; }
-.art-index, .visual-caption, .visual-kicker { font: 400 11px var(--mono); letter-spacing: .08em; }
-.art-index { position: absolute; right: 17px; top: 16px; color: var(--muted); }
+.hero-art { position: relative; overflow: hidden; border: 1px solid var(--line); background: #27251F; }
+.rig-graphic { display: block; width: 100%; height: auto; }
+.rig-animation-toggle { position: absolute; top: 10px; right: 10px; padding: 6px 9px; border: 1px solid #71695C; background: #34312B; color: #F7F3EB; font: 500 11px var(--sans); cursor: pointer; }
+.rig-animation-toggle:hover { background: #51493C; }
+.visual-caption, .visual-kicker { font: 400 11px var(--mono); letter-spacing: .08em; }
 .hero-foot { grid-column: 1/-1; display: flex; justify-content: space-between; align-items: center; margin-top: 8px; color: var(--muted); font: 400 12px var(--mono); letter-spacing: .05em; text-transform: uppercase; }
 .scroll-note span { font-size: 14px; margin-left: 9px; color: var(--amber-ink); }
 
@@ -288,7 +270,6 @@ button { color: inherit; }
 
 @media (max-width: 900px) {
   .hero { column-gap: 30px; }
-  .hero-art { height: 335px; }
   .intro-grid > div { padding-left: 14px; }
   .about-grid { gap: 50px; }
   .section-intro { max-width: 280px; }
@@ -309,12 +290,7 @@ button { color: inherit; }
   .hero-copy { padding-bottom: 0; }
   .hero h1 { font-size: clamp(44px, 11vw, 64px); }
   .hero-summary { font-size: 16px; }
-  .hero-art { height: 350px; max-width: 500px; width: 100%; margin: auto; }
-  .art-card-main { top: 96px; }
-  .art-card-small { left: 16px; bottom: 16px; }
-  .node-a { top: 56px; }
-  .node-b { bottom: 90px; }
-  .art-index { left: 16px; right: auto; }
+  .hero-art { max-width: 500px; width: 100%; margin: auto; }
   .hero-foot { margin-top: 0; }
   .intro-grid { grid-template-columns: 1fr 1fr; padding-block: 20px; }
   .intro-grid > div { height: 55px; padding-left: 14px !important; border-right: 0; }
