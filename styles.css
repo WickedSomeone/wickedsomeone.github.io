@@ -154,7 +154,6 @@ button { color: inherit; }
 
 .project-body { min-width: 0; padding: 24px 27px 25px; }
 .project-topline { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font: 400 12px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
-.project-index { flex: 0 0 auto; white-space: nowrap; color: var(--body-text); }
 .project-body h3 { font-size: 23px; line-height: 1.2; letter-spacing: -.055em; margin: 13px 0 9px; }
 .project-featured .project-body h3 { font-size: clamp(28px, 3.1vw, 38px); }
 .project-body > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
@@ -238,7 +237,6 @@ button { color: inherit; }
 .skills-grid .skill-card { grid-column: span 2; }
 .skills-grid .skill-card:nth-child(n+4) { grid-column: span 3; }
 .skill-card { min-height: 0; padding: 22px 21px; background: var(--surface); border: 1px solid var(--line); }
-.skill-number { color: var(--amber-ink); font: 400 12px var(--mono); }
 .skill-card h3 { margin: 12px 0 7px; font-size: 17px; letter-spacing: -.04em; }
 .skill-card p { min-height: 43px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .skill-card .tag-row { margin-top: 16px; }
@@ -343,7 +341,6 @@ button { color: inherit; }
   .project-body h3 { font-size: 21px; }
   .project-featured .project-body h3 { font-size: 27px; }
   .project-topline { flex-direction: column; }
-  .project-index { display: none; }
   .current-focus { flex-direction: column; }
   .footer-inner { font-size: 11px; }
 }
