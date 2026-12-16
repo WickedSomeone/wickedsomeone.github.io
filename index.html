@@ -66,14 +66,9 @@
         </div>
         <div class="hero-meta"><span>Unity 6</span><span>C#</span><span>Gameplay AI</span><span>Systems design</span></div>
       </div>
-      <div class="hero-art" role="img" aria-label="Abstract diagram of a player state connecting input, AI perception, and the game world">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-crosshair" aria-hidden="true">+</div>
-        <div class="art-card art-card-main"><span class="art-label">PLAYER STATE</span><strong>Engage</strong><div class="state-line"><i></i><i></i><i></i><i></i></div><span class="art-mono">state_machine.update()</span></div>
-        <div class="art-card art-card-small"><span class="pulse"></span><span>AI perception</span><b>ACTIVE</b></div>
-        <div class="art-node node-a">INPUT</div><div class="art-node node-b">WORLD</div>
-        <svg class="art-connectors" viewBox="0 0 500 440" aria-hidden="true"><path d="M88 115 C145 115 152 165 215 165"/><path d="M286 228 C350 228 351 300 421 300"/><path d="M176 320 C230 320 230 270 280 270"/></svg>
-        <span class="art-index">FIG. 01 / GAMEPLAY LOOP</span>
+      <div class="hero-art">
+        <img class="rig-graphic" src="assets/projects/character-rig-pipeline.png" data-animated-src="assets/projects/character-rig-pipeline.gif" alt="Conceptual architecture: PlayerRig extends CharacterRig, which discovers IRigOperator components. IInputOperator exposes MovementVector and JumpAction; IMovementOperator offers Move and Jump; IAnimatorOperator offers IdleWalk and Roll; IPlayerStateOperator inherits ChangeState; ICameraOperator offers Look and SnapBehindTarget; IWeaponOperator declares no additional members.">
+        <button class="rig-animation-toggle" type="button" data-rig-animation-toggle hidden>Pause animation</button>
       </div>
       <div class="hero-foot"><span>Gameplay programming · Unity / C#</span><span class="scroll-note">Scroll to explore <span aria-hidden="true">↓</span></span></div>
     </section>

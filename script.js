@@ -12,6 +12,36 @@
   let activeFilter = 'all';
   let returnFocusTo = null;
 
+  const rigGraphic = document.querySelector('.rig-graphic');
+  const rigToggle = document.querySelector('[data-rig-animation-toggle]');
+  if (rigGraphic && rigToggle) {
+    const stillSource = rigGraphic.getAttribute('src');
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let visible = !('IntersectionObserver' in window);
+    let paused = false;
+    const updateRigAnimation = () => {
+      const animate = visible && !document.hidden && !motionPreference.matches && !paused;
+      const source = animate ? rigGraphic.dataset.animatedSrc : stillSource;
+      if (rigGraphic.getAttribute('src') !== source) rigGraphic.setAttribute('src', source);
+      rigToggle.hidden = motionPreference.matches;
+      rigToggle.textContent = paused ? 'Play animation' : 'Pause animation';
+    };
+    rigToggle.addEventListener('click', () => {
+      paused = !paused;
+      updateRigAnimation();
+    });
+    document.addEventListener('visibilitychange', updateRigAnimation);
+    motionPreference.addEventListener('change', updateRigAnimation);
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        visible = entries[0].isIntersecting;
+        updateRigAnimation();
+      });
+      observer.observe(rigGraphic);
+    }
+    updateRigAnimation();
+  }
+
   const updateCount = (visible) => {
     if (!count) return;
     count.textContent = `Showing ${visible} of ${cards.length} projects`;
