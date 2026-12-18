@@ -10,7 +10,10 @@
   const closeButton = document.querySelector('[data-dialog-close]');
   const supportsDialog = Boolean(dialog && typeof dialog.showModal === 'function');
   let activeFilter = 'all';
+  const additionalHeading = document.querySelector('.additional-heading');
   let returnFocusTo = null;
+  let activeStudy = null;
+  let skipHistoryOnClose = false;
 
   const rigGraphic = document.querySelector('.rig-graphic');
   const rigToggle = document.querySelector('[data-rig-animation-toggle]');
@@ -58,6 +61,7 @@
         card.hidden = !matches;
         if (matches) visible += 1;
       });
+      if (additionalHeading) additionalHeading.hidden = filter !== 'all';
     };
     if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.startViewTransition(update);
@@ -100,19 +104,48 @@
     });
   };
 
-  const openCaseStudy = (trigger) => {
-    const card = trigger.closest('[data-project-card]');
+  const studyId = (card) => card.dataset.projectId || card.id;
+  const pageUrl = () => `${location.pathname}${location.search}`;
+
+  const openCaseStudy = (trigger, { history: mode = 'push', id } = {}) => {
+    const card = id
+      ? cards.find((item) => studyId(item) === id)
+      : trigger.closest('[data-project-card]');
     const source = card && card.querySelector('.case-content');
     const title = card && card.querySelector('h3');
-    if (!supportsDialog || !source || !title) return;
+    if (!supportsDialog || !source || !title) return false;
 
     const copy = source.cloneNode(true);
     makeIdsUnique(copy);
     dialogTitle.textContent = title.textContent.trim();
     dialogContent.replaceChildren(copy);
-    returnFocusTo = trigger;
-    dialog.showModal();
+    returnFocusTo = trigger || null;
+    activeStudy = studyId(card);
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
     closeButton.focus();
+
+    if (mode === 'push') history.pushState({ study: activeStudy }, '', `#${activeStudy}`);
+    else if (mode === 'initial') history.replaceState({ study: activeStudy, initial: true }, '');
+    else if (mode === 'adopt' && !(history.state && history.state.study)) history.replaceState({ study: activeStudy }, '');
+    return true;
+  };
+
+  const closeDialogFromHistory = () => {
+    if (!dialog.open) return;
+    skipHistoryOnClose = true;
+    dialog.close();
+  };
+
+  const syncStudyWithHash = (mode) => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const known = id && cards.some((card) => studyId(card) === id);
+    if (!known) {
+      closeDialogFromHistory();
+      return;
+    }
+    if (dialog.open && activeStudy === id) return;
+    openCaseStudy(null, { history: mode, id });
   };
 
   if (filterGroup) filterGroup.hidden = false;
@@ -136,6 +169,12 @@
       button.hidden = false;
       button.addEventListener('click', () => openCaseStudy(button));
     });
+    document.querySelectorAll('[data-open-study]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        openCaseStudy(link, { id: link.dataset.openStudy });
+      });
+    });
     document.querySelectorAll('[data-load-video]').forEach((button) => {
       button.hidden = false;
     });
@@ -152,7 +191,17 @@
       const target = triggerIsVisible ? returnFocusTo : filters.find((button) => button.dataset.filter === 'all');
       if (target) target.focus({ preventScroll: true });
       returnFocusTo = null;
+      activeStudy = null;
+      if (skipHistoryOnClose) {
+        skipHistoryOnClose = false;
+        return;
+      }
+      const state = history.state;
+      if (state && state.study && !state.initial) history.back();
+      else if (location.hash) history.replaceState(null, '', pageUrl());
     });
+    window.addEventListener('popstate', () => syncStudyWithHash('adopt'));
+    syncStudyWithHash('initial');
 
     dialogContent.addEventListener('click', (event) => {
       const playButton = event.target.closest('[data-load-video]');
