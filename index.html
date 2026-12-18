@@ -75,7 +75,7 @@
     <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
       <div class="section-heading">
         <div><p class="eyebrow">Selected projects <span class="heading-rule"></span></p><h2 id="work-title">Built to be played.</h2></div>
-        <p class="section-intro">Start with the Iron Echoes capstone, then see independent controller and editor-tool work. Smaller projects follow under additional work.</p>
+        <p class="section-intro">I led gameplay integration on Iron Echoes, built a modular character controller and created a Unity toolkit for designing 2.5D puzzle rooms.</p>
       </div>
 
       <div class="project-tools">
@@ -90,22 +90,32 @@
       </div>
 
       <div class="project-grid" data-project-grid>
-        <article class="project-card project-featured" id="iron-echoes" data-project-card data-project-id="iron-echoes" data-categories="gameplay ai systems">
-          <div class="project-visual visual-iron has-cover">
-            <span class="visual-kicker">ACTION RPG / CAPSTONE</span>
+        <article class="project-card" id="iron-echoes" data-project-card data-project-id="iron-echoes" data-categories="gameplay ai systems">
+          <div class="project-visual">
             <img class="project-cover" src="assets/projects/iron-echoes-fight.jpg" alt="Iron Echoes combat test scene with the player facing an enemy" loading="lazy" decoding="async">
-            <span class="visual-caption">GAMEPLAY SYSTEMS</span>
           </div>
           <div class="project-body">
-            <div class="project-topline"><span>Technical Lead &amp; Gameplay Programmer · Five-person university capstone · 2024–25</span></div>
+            <div class="project-topline">
+              <span class="project-role">Technical Lead &amp; Gameplay Programmer</span>
+              <span>5-person capstone · 2024–25</span>
+            </div>
             <h3>Iron Echoes: Zenith’s Uprising</h3>
-            <p>I led gameplay integration for a Unity action RPG. Players can accept a quest, change scenes, reload the game and turn it in to a different NPC. I built the quest and dialogue systems and adapted the save framework that keeps those interactions consistent.</p>
-            <p class="project-support">Four quest types · Four enemy types · Three boss phases</p>
-            <div class="tag-row"><span>Unity</span><span>C#</span><span>ScriptableObjects</span></div>
+            <p>In this post-apocalyptic action RPG, players can accept a quest from one character, save and quit, then complete it with a different character in another area.</p>
+            <ul class="contribution-list">
+              <li>Led gameplay integration, reviewed code and mentored three programmers.</li>
+              <li>Used ScriptableObjects to build four quest types and a dialogue system shared by NPCs and tutorials.</li>
+              <li>Adapted an interface-based JSON save system to restore quests, player levels, inventory, audio settings and door states.</li>
+              <li>Extended a shared AI state machine for four enemy types and built a three-phase boss with configurable attacks.</li>
+              <li>Co-wrote the story and quests, created two cutscenes and modeled three characters plus two variants.</li>
+            </ul>
             <div class="project-links">
-              <button class="project-open project-open-primary" type="button" data-open-details hidden>Read the case study <span aria-hidden="true">↗</span></button>
-              <a class="project-link" href="https://youtu.be/hOvUJcbdLDA" target="_blank" rel="noreferrer">Watch the project overview <span aria-hidden="true">↗</span></a>
-              <a class="project-link" href="https://strayife.itch.io/iron-echos" target="_blank" rel="noreferrer">Play on itch.io <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://youtu.be/u0To27jlDU0" target="_blank" rel="noreferrer" aria-label="Boss encounter for Iron Echoes: Zenith’s Uprising">Boss encounter <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://youtu.be/0AzWA-kEvyI" target="_blank" rel="noreferrer" aria-label="Quest demo for Iron Echoes: Zenith’s Uprising">Quest demo <span aria-hidden="true">↗</span></a>
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Iron Echoes: Zenith’s Uprising">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>Blender</span><span>Cinemachine</span><span>Timeline</span></div>
+              <a class="project-link" href="https://strayife.itch.io/iron-echos" target="_blank" rel="noreferrer" aria-label="Project page for Iron Echoes: Zenith’s Uprising">Project page <span aria-hidden="true">↗</span></a>
             </div>
             <details class="case-study">
               <summary>Read the Iron Echoes case study</summary>
@@ -148,9 +158,28 @@
         </article>
 
         <article class="project-card" id="character-controller" data-project-card data-project-id="character-controller" data-categories="systems gameplay">
-          <div class="project-visual visual-modular" aria-hidden="true"><span class="visual-kicker">UNITY 6 / SYSTEMS</span><div class="module-stack"><span>INPUT</span><b>RIG</b><span>STATE</span><i>+</i></div><span class="visual-caption">COMPOSABLE ARCHITECTURE</span></div>
-          <div class="project-body"><div class="project-topline"><span>Independent Unity 6 prototype · Ongoing</span></div><h3>Modular Character Controller Framework</h3><p>I separated movement, input, animation and camera control behind C# interfaces. A state factory coordinates locomotion, buffered jumps and animation-synchronized dodges.</p><div class="tag-row"><span>Unity 6</span><span>C#</span><span>Input System</span></div>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-diagram" src="assets/projects/character-rig.svg" alt="CharacterRig connects input, movement, camera and animation through C# interfaces." loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Gameplay Programmer</span>
+              <span>Independent prototype</span>
+            </div>
+            <h3>Modular Character Controller Framework</h3>
+            <p>In this Unity 6 prototype, the same dodge can end in a strafe or a fall. The controller checks for ground contact as the roll ends and selects the next movement state.</p>
+            <ul class="contribution-list">
+              <li>Separated movement, input, animation and camera control into interchangeable C# components.</li>
+              <li>Built a state factory that creates each movement state once and reuses it on subsequent transitions.</li>
+              <li>Implemented jump buffering and an over-the-shoulder camera for strafing.</li>
+              <li>Calculated dodge direction relative to the camera and matched the roll animation to the dodge duration.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Modular Character Controller Framework">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity 6</span><span>C#</span><span>Input System</span><span>Cinemachine</span></div>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A systems experiment in splitting player responsibilities into focused, replaceable operators. A BossFight test scene provides the context.</p><div class="case-facts"><p><span>Role</span>Solo developer</p><p><span>Team</span>Individual project</p><p><span>Technology</span>Unity 6, C#, Unity Input System</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Interface-based movement, animation, camera, and input operators.</li><li>A state factory for player movement and attack states, including a dodge roll synced to the animator.</li><li>Strafe-only movement with a shoulder camera and a jump buffer.</li><li>An animation pipeline for the playable character.</li></ul></section>
               <section class="case-block"><h4>Architecture</h4><p>The diagram shows the intended operator layout at a high level and does not expose private source code. It includes both implemented and planned operators.</p>
                 <figure class="architecture-figure">
@@ -180,9 +209,28 @@
         </article>
 
         <article class="project-card" id="influence-toolkit" data-project-card data-project-id="influence-toolkit" data-categories="tools ai systems">
-          <div class="project-visual visual-editor" aria-hidden="true"><span class="visual-kicker">UNITY EDITOR / LEVEL TOOLS</span><div class="editor-canvas"><span class="editor-wall wall-a"></span><span class="editor-wall wall-b"></span><span class="editor-wall wall-c"></span><span class="editor-node"></span><span class="editor-handle handle-a"></span><span class="editor-handle handle-b"></span><span class="editor-handle handle-c"></span></div><span class="visual-caption">CUSTOM EDITOR TOOLS</span></div>
-          <div class="project-body"><div class="project-topline"><span>GAME 415 · Spring 2024 · Gameplay and tools programmer</span></div><h3>Influence Level Building Toolkit</h3><p>I built a 2.5D Unity toolkit that lets designers lay out rooms, wire pressure plates to doors and test push-and-pull puzzles. Custom Inspectors handle wall placement and flag missing scenes before play.</p><div class="tag-row"><span>Unity</span><span>C#</span><span>Editor scripting</span></div>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-diagram" src="assets/projects/wall-placement.svg" alt="The Influence Inspector can extend a wall left, straight or right from the selected pivot, or place a door." loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Gameplay &amp; Tools Programmer</span>
+              <span>GAME 415 · Spring 2024</span>
+            </div>
+            <h3>Influence Level Building Toolkit</h3>
+            <p>Based on a classmate’s concept, this 2.5D Unity toolkit lets designers build puzzle rooms without writing code. A door opens only when the right objects occupy all its pressure plates.</p>
+            <ul class="contribution-list">
+              <li>Created Inspector buttons that place walls and doors relative to the selected piece’s pivot and orientation.</li>
+              <li>Added Scene view gizmos for ability range and a one-click fix for scenes missing from the build.</li>
+              <li>Implemented push and pull abilities, color-coded puzzles and enemy patrol, chase and attack behaviors.</li>
+              <li>Adjusted sprite sorting so the player can walk in front of and behind the same wall.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Influence Level Building Toolkit">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>Editor scripting</span><span>2.5D</span></div>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A classmate supplied the puzzle concept. I built the Unity toolkit that lets a designer turn it into playable rooms. The player pushes red objects, pulls blue ones and can move purple objects either way. Designers assign pressure plates to a door, which opens only when every assigned plate is active.</p><div class="case-facts"><p><span>Role</span>Gameplay and tools programmer</p><p><span>Course</span>GAME 415, Spring 2024</p><p><span>Technology</span>Unity, C#, 2.5D, editor scripting</p></div>
               <section class="case-block"><h4>Wall placement</h4><p>The tricky part of building a room was deciding what “left” meant after a turn. I marked the selected wall’s pivot with a magenta sphere and calculated the next piece’s position from that pivot and the wall’s orientation. I also adjusted sprite layering and transparency sorting so the player could pass in front of and behind the same wall.</p></section>
               <section class="case-block"><h4>Designer feedback in the Inspector</h4><p>I added Scene view gizmos to preview ability range and tooltips to explain settings. When a designer selects a destination scene missing from the build, the Inspector displays a warning and an Add to Build Index button. The designer can fix the setup without leaving the Inspector.</p></section>
@@ -192,43 +240,138 @@
         </article>
 
         <article class="project-card" id="echoes-of-chaos" data-project-card data-project-id="echoes-of-chaos" data-categories="gameplay ai">
-          <div class="project-visual visual-echo has-cover"><span class="visual-kicker">STEALTH / PURSUIT</span><img class="project-cover" src="assets/projects/echoes-of-chaos-enemy.jpg" alt="Zombie enemy in the foggy castle environment from Echoes of Chaos" loading="lazy" decoding="async"><span class="visual-caption">ENEMY BEHAVIOR</span></div>
-          <div class="project-body"><div class="project-topline"><span>Class project · Programmer · Two-person team · Playable build</span></div><h3>Echoes of Chaos</h3><p>A teammate and I built my first complete gameplay loop for a three-environment stealth-horror class project. I programmed zombie vision, A* pursuit for the tank enemy and player interactions with keys, bombs and light.</p><div class="tag-row"><span>Unity</span><span>C#</span><span>A* pathfinding</span></div><a class="project-link" href="https://strayife.itch.io/echos-of-chaos" target="_blank" rel="noreferrer">Play the build <span aria-hidden="true">↗</span></a>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-cover" src="assets/projects/echoes-of-chaos-enemy.jpg" alt="Zombie enemy in the foggy castle environment from Echoes of Chaos" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Gameplay Programmer</span>
+              <span>2-person class project</span>
+            </div>
+            <h3>Echoes of Chaos</h3>
+            <p>In this first-person stealth horror game, players must decide when to hide and when to fight. Encounters range from zombies that hunt by sight to ghosts that retreat from light.</p>
+            <ul class="contribution-list">
+              <li>Built a zombie state machine that uses field-of-view checks to detect the player.</li>
+              <li>Implemented A* pathfinding so the tank enemy can pursue players around obstacles.</li>
+              <li>Developed a configurable controller for crouching, picking up items and throwing bombs.</li>
+              <li>Scripted key-and-lock puzzles and light-based combat across three environments.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Echoes of Chaos">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>A* pathfinding</span><span>Enemy AI</span></div>
+              <a class="project-link" href="https://strayife.itch.io/echos-of-chaos" target="_blank" rel="noreferrer" aria-label="Play on itch.io for Echoes of Chaos">Play on itch.io <span aria-hidden="true">↗</span></a>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A two-person stealth-horror class project centered on readable enemy pursuit and player options.</p><figure class="case-image"><img src="assets/projects/echoes-of-chaos-enemy.jpg" alt="Zombie enemy in the foggy castle environment from Echoes of Chaos" loading="lazy" decoding="async"><figcaption>Enemy encounter in the castle environment</figcaption></figure><div class="case-facts"><p><span>Role</span>Gameplay programmer</p><p><span>Team</span>Two-person class project</p><p><span>Technology</span>Unity, C#, A* pathfinding</p></div><section class="case-block"><h4>Contributions</h4><ul><li>State-machine zombie behavior with field-of-view sensing.</li><li>A* navigation for a pursuing tank enemy, which also uses sensors.</li><li>Configurable player movement, crouching, item pickup, bomb throwing and light-based combat.</li><li>A key-and-lock system.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A playable coursework build with three environments, featuring two contrasting encounters: zombies that rely on line of sight, and a tank that uses A* to navigate around obstacles.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://strayife.itch.io/echos-of-chaos" target="_blank" rel="noreferrer">Open Echoes of Chaos on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
           </div>
         </article>
 
         <article class="project-card" id="ethereal-armageddon" data-project-card data-project-id="ethereal-armageddon" data-categories="gameplay ai systems">
-          <div class="project-visual visual-ethereal has-cover"><span class="visual-kicker">QUEST / DIALOGUE</span><img class="project-cover" src="assets/projects/ethereal-armageddon-quest.jpg" alt="Ethereal Armageddon quest objective in a nighttime village scene" loading="lazy" decoding="async"><span class="visual-caption">MODULAR CONTENT</span></div>
-          <div class="project-body"><div class="project-topline"><span>In development · Lead programmer · Two-person team</span></div><h3>Ethereal Armageddon</h3><p>As lead programmer on a two-person RPG prototype, I built a third-person controller with target lock-on, NavMesh enemies and reusable quest and dialogue assets.</p><div class="tag-row"><span>Unity</span><span>C#</span><span>ScriptableObjects</span><span>Shader Graph</span></div><a class="project-link" href="https://wickedsomeone.itch.io/etherial-armageddon" target="_blank" rel="noreferrer">Project page <span aria-hidden="true">↗</span></a>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-cover" src="assets/projects/ethereal-armageddon-quest.jpg" alt="Ethereal Armageddon quest objective in a nighttime village scene" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Lead Programmer</span>
+              <span>2-person RPG prototype</span>
+            </div>
+            <h3>Ethereal Armageddon</h3>
+            <p>In this third-person RPG prototype, players leave a village to hunt enemies and gather items. The quest system links each objective to the dialogue players see when they return.</p>
+            <ul class="contribution-list">
+              <li>Built reusable ScriptableObjects for quest objectives, rewards and NPC dialogue.</li>
+              <li>Developed a third-person controller with a Cinemachine camera and target lock-on.</li>
+              <li>Combined state machines with NavMesh navigation to control enemy movement and behavior.</li>
+              <li>Built the menus and audio manager, then used Shader Graph to create water and fire effects.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Ethereal Armageddon">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>Cinemachine</span><span>Shader Graph</span></div>
+              <a class="project-link" href="https://wickedsomeone.itch.io/etherial-armageddon" target="_blank" rel="noreferrer" aria-label="Project page for Ethereal Armageddon">Project page <span aria-hidden="true">↗</span></a>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A two-person RPG vertical slice where reusable quest content and exploration systems were central to the work.</p><figure class="case-image"><img src="assets/projects/ethereal-armageddon-quest.jpg" alt="Active kill-rats and flower-gathering objectives shown in Ethereal Armageddon" loading="lazy" decoding="async"><figcaption>Quest objectives displayed in a nighttime playtest</figcaption></figure><div class="case-facts"><p><span>Role</span>Lead programmer</p><p><span>Team</span>Two-person team</p><p><span>Technology</span>Unity, C#, Cinemachine, ScriptableObjects, Shader Graph</p></div><section class="case-block"><h4>My responsibilities</h4><ul><li>Third-person controller with Cinemachine and target lock-on.</li><li>State-based enemy AI with NavMesh navigation.</li><li>Modular quest and dialogue assets, including quest icons.</li><li>Audio manager, menus, UI and NPC setup.</li><li>Water and fire effects in Shader Graph, a fire pit and invisible boundary walls.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Established reusable gameplay and narrative systems for the vertical slice. Cross-scene quest persistence is covered in the Iron Echoes case study.</p></section><section class="case-block"><h4>Project page</h4><p><a href="https://wickedsomeone.itch.io/etherial-armageddon" target="_blank" rel="noreferrer">Open Ethereal Armageddon on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
           </div>
         </article>
 
-        <h3 class="additional-heading" id="additional-work">Additional work</h3>
-
         <article class="project-card" id="photogrammetry-game" data-project-card data-project-id="photogrammetry-game" data-categories="gameplay">
-          <div class="project-visual visual-photo has-cover"><span class="visual-kicker">INTERACTIVE SHOWCASE</span><img class="project-cover" src="assets/projects/photogrammetry-hallway.jpg" alt="Cellphone-scanned hallway recreated as a 3D game environment" loading="lazy" decoding="async"><span class="visual-caption">PHOTOGRAMMETRY</span></div>
-          <div class="project-body"><div class="project-topline"><span>Interaction in a scanned space · Lead programmer · Two-person team</span></div><h3>Photogrammetry Game</h3><p>I led programming on a two-person Unity project that turned a phone-scanned hallway into a playable space with jumping, particle avoidance and item placement.</p><div class="tag-row"><span>Unity</span><span>C#</span><span>Photogrammetry</span></div><a class="project-link" href="https://wickedsomeone.itch.io/photogrammetry-game" target="_blank" rel="noreferrer">Play the game <span aria-hidden="true">↗</span></a>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual" id="additional-work">
+            <img class="project-cover" src="assets/projects/photogrammetry-hallway.jpg" alt="Cellphone-scanned hallway recreated as a 3D game environment" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Lead Programmer</span>
+              <span>2-person class project · Fall 2023</span>
+            </div>
+            <h3>Photogrammetry Game</h3>
+            <p>A real hallway became a playable obstacle course in Unity. The project explored how a space captured on a phone could support movement challenges and puzzles.</p>
+            <ul class="contribution-list">
+              <li>Captured the hallway with photogrammetry and integrated the resulting 3D model into Unity.</li>
+              <li>Built a player controller and scripted challenges that require precise jumps and dodging particles.</li>
+              <li>Programmed how players interact with objects and place them in the scanned environment.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Photogrammetry Game">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>Photogrammetry</span></div>
+              <a class="project-link" href="https://wickedsomeone.itch.io/photogrammetry-game" target="_blank" rel="noreferrer" aria-label="Play on itch.io for Photogrammetry Game">Play on itch.io <span aria-hidden="true">↗</span></a>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A short playable showcase that puts a real scanned hallway at the center of the experience.</p><figure class="case-image"><img src="assets/projects/photogrammetry-hallway.jpg" alt="Scanned hallway recreated as a playable environment" loading="lazy" decoding="async"><figcaption>Cellphone photogrammetry capture inside the game</figcaption></figure><div class="case-facts"><p><span>Role</span>Lead programmer</p><p><span>Team</span>Two-person team</p><p><span>Technology</span>Unity, C#, photogrammetry</p></div><section class="case-block"><h4>Movement and interaction logic I wrote</h4><ul><li>Jumping and particle-avoidance challenges.</li><li>Item-placement and interaction logic.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A concise interactive experience built around a captured real-world space.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://wickedsomeone.itch.io/photogrammetry-game" target="_blank" rel="noreferrer">Open the Photogrammetry Game on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
           </div>
         </article>
 
         <article class="project-card" id="the-last-bastion" data-project-card data-project-id="the-last-bastion" data-categories="gameplay systems">
-          <div class="project-visual visual-bastion has-cover"><span class="visual-kicker">UNITY / TOWER DEFENSE</span><img class="project-cover" src="assets/projects/the-last-bastion-defense.jpg" alt="Tower-defense map with a winding enemy route, tower selection buttons, and castle status HUD" loading="lazy" decoding="async"><span class="visual-caption">DEFENSE SYSTEMS</span></div>
-          <div class="project-body"><div class="project-topline"><span>Level design under a deadline · GameDev.tv Game Jam 2024 · Three-person team</span></div><h3>The Last Bastion</h3><p>For a 10-day, three-person tower defense jam, I designed the route and tower placement areas, created 3D assets and built effects for attacks and destruction.</p><div class="tag-row"><span>Unity</span><span>Blender / Maya</span><span>VFX Graph</span><span>Shader Graph</span></div><a class="project-link" href="https://strayife.itch.io/thelastbaston" target="_blank" rel="noreferrer">Play on itch.io <span aria-hidden="true">↗</span></a>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-cover" src="assets/projects/the-last-bastion-defense.jpg" alt="Tower-defense map with a winding enemy route, tower selection buttons, and castle status HUD" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Level Designer, 3D Artist &amp; VFX Artist</span>
+              <span>3-person jam team · 2024</span>
+            </div>
+            <h3>The Last Bastion</h3>
+            <p>Players choose from seven tower types to defend a castle along a winding path. The team built this tower defense game in 10 days for the GameDev.tv Game Jam.</p>
+            <ul class="contribution-list">
+              <li>Designed the map so players could weigh each tower position against how much of the enemy route it covered.</li>
+              <li>Created the game’s 3D assets in Blender and Maya.</li>
+              <li>Built custom particle effects and shaders for attacks and destruction.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for The Last Bastion">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>Blender</span><span>VFX Graph</span><span>Shader Graph</span></div>
+              <a class="project-link" href="https://strayife.itch.io/thelastbaston" target="_blank" rel="noreferrer" aria-label="Play on itch.io for The Last Bastion">Play on itch.io <span aria-hidden="true">↗</span></a>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A three-person tower-defense game made during the 10-day GameDev.tv Game Jam 2024. The team built the wider game; this page covers my part.</p><figure class="case-image"><img src="assets/projects/the-last-bastion-defense.jpg" alt="Tower defense prototype showing seven tower choices and castle health" loading="lazy" decoding="async"><figcaption>Tower selection and castle status in the prototype</figcaption></figure><div class="case-facts"><p><span>Role</span>3D artist, level designer, and VFX</p><p><span>Team</span>Three developers</p><p><span>Technology</span>Unity, Blender / Maya, VFX Graph, Shader Graph</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Designed the enemy route and tower placement areas, balancing difficulty with placement options.</li><li>Created the 3D art assets used in the game.</li><li>Built particle effects and shaders to communicate attacks and destruction.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>Completed as the team’s first game-jam project.</p></section><section class="case-block"><h4>Play</h4><p><a href="https://strayife.itch.io/thelastbaston" target="_blank" rel="noreferrer">Open The Last Bastion on itch.io <span aria-hidden="true">↗</span></a></p></section></div></details>
           </div>
         </article>
 
         <article class="project-card" id="car-state-machine" data-project-card data-project-id="car-state-machine" data-categories="gameplay systems">
-          <div class="project-visual visual-car has-cover"><span class="visual-kicker">UNITY / VEHICLE SYSTEMS</span><img class="project-cover" src="assets/projects/physics-car-state-machine.jpg" alt="Low-poly car in a Unity physics test scene" loading="lazy" decoding="async"><span class="visual-caption">STATE LIFECYCLE</span></div>
-          <div class="project-body"><div class="project-topline"><span>Update timing · Gameplay systems prototype</span></div><h3>Physics-Based Car State Machine</h3><p>I built a Unity vehicle prototype with WheelColliders and a reusable state machine that separates frame updates from physics ticks. The low-poly car model is not mine.</p><div class="tag-row"><span>Unity</span><span>C#</span><span>Physics</span><span>State machines</span></div>
-            <button class="project-open" type="button" data-open-details hidden>Read case study <span aria-hidden="true">↗</span></button>
+          <div class="project-visual">
+            <img class="project-cover" src="assets/projects/physics-car-state-machine.jpg" alt="Low-poly car in a Unity physics test scene" loading="lazy" decoding="async">
+          </div>
+          <div class="project-body">
+            <div class="project-topline">
+              <span class="project-role">Gameplay Programmer</span>
+              <span>Vehicle prototype</span>
+            </div>
+            <h3>Physics-Based Car State Machine</h3>
+            <p>This driving prototype uses separate states for idling and driving. Releasing the throttle lets the car coast until its speed drops below the threshold for returning to idle.</p>
+            <ul class="contribution-list">
+              <li>Ran steering and motor updates on fixed physics ticks while checking braking and speed each frame.</li>
+              <li>Applied torque to all four wheels and smoothed steering changes on the front axle.</li>
+              <li>Matched each wheel model’s rotation and position to its WheelCollider.</li>
+              <li>Exposed motor force, brake force and steering limits in the Unity Inspector.</li>
+            </ul>
+            <div class="project-links">
+              <button class="project-open" type="button" data-open-details hidden aria-label="Read case study for Physics-Based Car State Machine">Read case study <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row"><span>Unity</span><span>C#</span><span>WheelCollider</span><span>State machines</span></div>
+            </div>
             <details class="case-study"><summary>Read case study</summary><div class="case-content"><p class="case-lede">A small vehicle-control prototype built to explore how state lifecycle methods can separate gameplay updates from physics ticks.</p><figure class="case-image"><img src="assets/projects/physics-car-state-machine.jpg" alt="Low-poly car in a Unity physics test scene" loading="lazy" decoding="async"><figcaption>Vehicle test scene. Car model not created by me.</figcaption></figure><div class="case-facts"><p><span>Role</span>Gameplay systems programming</p><p><span>Technology</span>Unity, C#, physics, state machines</p></div><section class="case-block"><h4>Contributions</h4><ul><li>Defined a state base class with Enter and Exit lifecycle hooks.</li><li>Separated per-frame updates from fixed physics updates.</li><li>Used WheelColliders and a test scene to explore physics-based vehicle behavior.</li></ul></section><section class="case-block"><h4>Outcome</h4><p>A vehicle prototype paired with a reusable state lifecycle for gameplay logic.</p></section></div></details>
           </div>
         </article>

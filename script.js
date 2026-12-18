@@ -10,7 +10,6 @@
   const closeButton = document.querySelector('[data-dialog-close]');
   const supportsDialog = Boolean(dialog && typeof dialog.showModal === 'function');
   let activeFilter = 'all';
-  const additionalHeading = document.querySelector('.additional-heading');
   let returnFocusTo = null;
   let activeStudy = null;
   let skipHistoryOnClose = false;
@@ -61,7 +60,6 @@
         card.hidden = !matches;
         if (matches) visible += 1;
       });
-      if (additionalHeading) additionalHeading.hidden = filter !== 'all';
     };
     if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.startViewTransition(update);
