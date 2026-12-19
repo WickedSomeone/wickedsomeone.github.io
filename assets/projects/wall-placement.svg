@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481 192" font-family="Consolas, monospace" font-size="11">
+  <title>Influence toolkit wall placement from a selected pivot</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#343931"/>
+    </pattern>
+  </defs>
+  <rect width="481" height="192" fill="#242723"/>
+  <rect width="481" height="192" fill="url(#grid)"/>
+  <text x="19" y="22" fill="#9bd7c8">2.5D &#160; / &#160; WALL PLACEMENT</text>
+  <path d="M52 48V112H208" stroke="#f1b65e" stroke-width="9" fill="none"/>
+  <g stroke="#9bd7c8" stroke-width="2.4" fill="none">
+    <path d="M208 112V55M208 112v57" stroke-dasharray="6 4"/>
+    <path d="M208 112h73" stroke-dasharray="8 5"/>
+    <path d="M203 61l5-6 5 6M203 163l5 6 5-6M273 107l8 5-8 5" stroke-width="1.7"/>
+  </g>
+  <circle cx="208" cy="112" r="8" fill="#f197d6" stroke="#242723" stroke-width="4"/>
+  <g fill="#9bd7c8">
+    <text x="157" y="136" fill="#f197d6" font-weight="bold">PIVOT</text>
+    <text x="219" y="64">LEFT</text>
+    <text x="219" y="167">RIGHT</text>
+    <text x="239" y="100">STRAIGHT</text>
+  </g>
+  <rect x="326" y="36" width="131" height="133" rx="5" fill="#2d312d" stroke="#565e54"/>
+  <text x="341" y="56" fill="#cfc8bb" font-weight="bold">INSPECTOR</text>
+  <path d="M339 66H445" stroke="#565e54"/>
+  <rect x="339" y="79" width="105" height="29" rx="3" fill="#f1b65e"/>
+  <rect x="339" y="118" width="105" height="29" rx="3" fill="#41453d"/>
+  <g text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="600" font-size="12">
+    <text x="391.5" y="98" fill="#1b1a17">Build Wall</text>
+    <text x="391.5" y="137" fill="#fff9ed">Build Door</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481 192" font-family="Consolas, monospace">
+  <title>CharacterRig and its four C# interfaces</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#343931"/>
+    </pattern>
+  </defs>
+  <rect width="481" height="192" fill="#242723"/>
+  <rect width="481" height="192" fill="url(#grid)"/>
+  <text x="19" y="22" font-size="11" fill="#9bd7c8">CHARACTER RIG &#160; / &#160; C# INTERFACES</text>
+  <path d="M138 68h29v72h-29M343 68h-29v72h29M167 104h147" fill="none" stroke="#9bd7c8" stroke-width="1.2"/>
+  <g fill="#303a35" stroke="#739689">
+    <rect x="34" y="51" width="104" height="34" rx="4"/>
+    <rect x="34" y="123" width="104" height="34" rx="4"/>
+    <rect x="343" y="51" width="104" height="34" rx="4"/>
+    <rect x="343" y="123" width="104" height="34" rx="4"/>
+  </g>
+  <g fill="#9bd7c8">
+    <circle cx="138" cy="68" r="2.5"/>
+    <circle cx="138" cy="140" r="2.5"/>
+    <circle cx="343" cy="68" r="2.5"/>
+    <circle cx="343" cy="140" r="2.5"/>
+  </g>
+  <rect x="182.5" y="82" width="116" height="44" rx="4" fill="#f0b662"/>
+  <g text-anchor="middle" font-size="12" font-weight="bold" fill="#fff9ed">
+    <text x="86" y="72">INPUT</text>
+    <text x="86" y="144">MOVEMENT</text>
+    <text x="395" y="72">CAMERA</text>
+    <text x="395" y="144">ANIMATION</text>
+    <text x="240.5" y="108" font-size="13" fill="#1b1a17">CharacterRig</text>
+  </g>
+</svg>
