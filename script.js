@@ -120,7 +120,7 @@
     returnFocusTo = trigger || null;
     activeStudy = studyId(card);
     if (!dialog.open) dialog.showModal();
-    dialog.scrollTop = 0;
+    dialogContent.scrollTop = 0;
     closeButton.focus();
 
     if (mode === 'push') history.pushState({ study: activeStudy }, '', `#${activeStudy}`);
